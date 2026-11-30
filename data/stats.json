@@ -6,7 +6,7 @@
   "headline": [
     {
       "label": "Toplam takipçi",
-      "value": 3844,
+      "value": 3989,
       "type": "number"
     },
     {
@@ -54,17 +54,17 @@
       "url": "https://www.tiktok.com/@gozde.cooks",
       "metrics": [
         {
-          "label": "Toplam izlenme",
-          "value": 15379
-        },
-        {
-          "label": "Video",
-          "value": 8,
+          "label": "Takipçi",
+          "value": 178,
           "type": "number"
         },
         {
-          "label": "Beğeni",
-          "value": 187,
+          "label": "İzlenme · 60 gün",
+          "value": 35800
+        },
+        {
+          "label": "Beğeni · 60 gün",
+          "value": 373,
           "type": "number"
         }
       ]
@@ -98,7 +98,7 @@
     },
     {
       "label": "Beğeni",
-      "value": 11550
+      "value": 11961
     },
     {
       "label": "Yorum",
@@ -107,11 +107,11 @@
     },
     {
       "label": "Kaydetme",
-      "value": 2998
+      "value": 4109
     },
     {
       "label": "Paylaşım",
-      "value": 1649
+      "value": 2452
     },
     {
       "label": "Günlük ort. izlenme",
@@ -204,7 +204,7 @@
       "shares": 564,
       "saves": 574,
       "follows": 146,
-      "url": "https://www.instagram.com/gozdeoztuuurk/reels/"
+      "url": "https://www.instagram.com/reel/DgDL0uhS7hK/"
     },
     {
       "title": "Ankara'nın En İyi 5 Dönercisi · Azim Beşiktaş Döner",
@@ -262,7 +262,7 @@
         },
         {
           "label": "İzlenme",
-          "value": 292793
+          "value": 293086
         },
         {
           "label": "Yeni takipçi",
@@ -277,12 +277,12 @@
           "url": "https://www.instagram.com/reel/DfxKPRny8W9/"
         },
         {
-          "image": "assets/covers/doner-mutlu.jpg",
-          "url": "https://www.instagram.com/gozdeoztuuurk/reels/"
+          "image": "assets/covers/DgDL0uhS7hK.jpg",
+          "url": "https://www.instagram.com/reel/DgDL0uhS7hK/"
         },
         {
-          "image": "assets/covers/doner-cankaya.jpg",
-          "url": "https://www.instagram.com/gozdeoztuuurk/reels/"
+          "image": "assets/covers/DgU_rFjRGrV.jpg",
+          "url": "https://www.instagram.com/reel/DgU_rFjRGrV/"
         }
       ],
       "upcoming": 2
