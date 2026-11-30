@@ -1,17 +1,17 @@
 {
   "sample": false,
-  "updated": "2026-11-17",
-  "period": "18 Ağustos – 16 Kasım 2026",
-  "growth90": 908,
+  "updated": "2026-11-30",
+  "period": "1 Eylül – 29 Kasım 2026",
+  "growth90": 999,
   "headline": [
     {
       "label": "Toplam takipçi",
-      "value": 3603,
+      "value": 3844,
       "type": "number"
     },
     {
       "label": "Toplam Reels izlenme · 90 gün",
-      "value": 319966
+      "value": 478675
     },
     {
       "label": "Ortalama izlenme / video",
@@ -31,7 +31,7 @@
       "metrics": [
         {
           "label": "Takipçi",
-          "value": 3570,
+          "value": 3811,
           "type": "number"
         },
         {
@@ -94,7 +94,7 @@
   "last90": [
     {
       "label": "İzlenme",
-      "value": 319966
+      "value": 478675
     },
     {
       "label": "Beğeni",
@@ -115,7 +115,7 @@
     },
     {
       "label": "Günlük ort. izlenme",
-      "value": 3555,
+      "value": 5319,
       "type": "number"
     }
   ],
@@ -135,71 +135,85 @@
     {
       "date": "2026-11-16",
       "value": 3570
+    },
+    {
+      "date": "2026-11-29",
+      "value": 3811
     }
   ],
   "audience": {
-    "female": 73.3,
-    "male": 26.7,
+    "female": 71.2,
+    "male": 28.8,
     "ages": [
       {
         "range": "18-24",
-        "pct": 3.5
+        "pct": 3.4
       },
       {
         "range": "25-34",
-        "pct": 32.3
+        "pct": 30.2
       },
       {
         "range": "35-44",
-        "pct": 21.3
+        "pct": 22.1
       },
       {
         "range": "45-54",
-        "pct": 23.2
+        "pct": 23.6
       },
       {
         "range": "55-64",
-        "pct": 14.0
+        "pct": 14.7
       },
       {
         "range": "65+",
-        "pct": 5.7
+        "pct": 6.0
       }
     ],
     "locationsTitle": "Ülkeler",
     "cities": [
       {
         "name": "Türkiye",
-        "pct": 91.1
+        "pct": 91.5
       },
       {
         "name": "Almanya",
-        "pct": 4.1
+        "pct": 4.0
       },
       {
         "name": "Suriye",
-        "pct": 1.1
+        "pct": 1.0
       },
       {
-        "name": "ABD",
+        "name": "İngiltere",
         "pct": 0.3
       },
       {
-        "name": "Hollanda",
+        "name": "ABD",
         "pct": 0.2
       }
     ],
-    "activeHours": "Salı, Çarşamba ve Perşembe · 21:00–00:00"
+    "activeHours": "Salı, Perşembe ve Pazar · 21:00–00:00"
   },
   "topReels": [
     {
+      "title": "Ankara'nın En İyi 5 Dönercisi · Mutlu Lokantası Çankaya",
+      "views": 137544,
+      "likes": 546,
+      "comments": 154,
+      "shares": 564,
+      "saves": 574,
+      "follows": 146,
+      "url": "https://www.instagram.com/gozdeoztuuurk/reels/"
+    },
+    {
       "title": "Ankara'nın En İyi 5 Dönercisi · Azim Beşiktaş Döner",
-      "views": 103623,
-      "comments": 111,
-      "shares": 516,
-      "likes": 468,
-      "saves": 623,
-      "follows": 87,
+      "views": 120214,
+      "comments": 129,
+      "shares": 607,
+      "likes": 545,
+      "saves": 727,
+      "follows": 111,
       "url": "https://www.instagram.com/reel/DfxKPRny8W9/"
     },
     {
@@ -233,42 +247,42 @@
       "likes": 267,
       "comments": 10,
       "shares": 82
-    },
-    {
-      "title": "Yüksek Proteinli Nohut Poğaça",
-      "url": "https://www.instagram.com/reel/DbYfnZbORfR/",
-      "views": 26144,
-      "likes": 231,
-      "comments": 25,
-      "shares": 51
     }
   ],
   "series": [
     {
       "title": "Ankara'nın En İyi 5 Dönercisi",
       "emoji": "🥙",
-      "description": "Ankara'nın sevilen dönercilerini tek tek geziyorum: sıra, lezzet, fiyat ve ikramlar. İlk durak Azim Beşiktaş Döner.",
+      "description": "Ankara'nın sevilen dönercilerini tek tek geziyorum: sıra, lezzet, fiyat ve ikramlar. Şimdiye kadar Azim Beşiktaş Döner, Mutlu Lokantası ve Çankaya Lokantası; iki durak daha yolda.",
       "metrics": [
         {
           "label": "Video",
-          "value": 1,
+          "value": 3,
           "type": "number"
         },
         {
           "label": "İzlenme",
-          "value": 103623
+          "value": 292793
         },
         {
-          "label": "Paylaşım",
-          "value": 516,
+          "label": "Yeni takipçi",
+          "value": 310,
           "type": "number"
         }
       ],
-      "badge": "Yeni seri · ilk bölüm +87 takipçi",
+      "badge": "Yeni seri · Mutlu Lokantası bölümü 138 B izlenme",
       "covers": [
         {
           "image": "assets/covers/DfxKPRny8W9.jpg",
           "url": "https://www.instagram.com/reel/DfxKPRny8W9/"
+        },
+        {
+          "image": "assets/covers/doner-mutlu.jpg",
+          "url": "https://www.instagram.com/gozdeoztuuurk/reels/"
+        },
+        {
+          "image": "assets/covers/doner-cankaya.jpg",
+          "url": "https://www.instagram.com/gozdeoztuuurk/reels/"
         }
       ],
       "upcoming": 2
