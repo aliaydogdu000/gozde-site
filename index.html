@@ -4,21 +4,25 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gözde ÖZTÜRK AYDOĞDU · @gozdeoztuuurk</title>
-  <meta name="description" content="Tarif ve içerik üreticisi, moleküler biyolog. Media kit, mekan haritası ve iş birliği.">
+  <meta name="description" content="Glutensiz tarifler, mekan haritası, media kit ve iş birliği. Moleküler biyolog ve içerik üreticisi.">
   <meta property="og:title" content="Gözde ÖZTÜRK AYDOĞDU · @gozdeoztuuurk">
   <meta property="og:description" content="Tarif & İçerik Üreticisi · Moleküler Biyolog · Ankara">
   <meta property="og:image" content="assets/avatar.jpg">
-  <meta name="theme-color" content="#fdf6f1">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌻</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=4">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css?v=5">
 </head>
 <body>
   <main class="links-wrap">
-    <header class="profile">
+    <div class="molecule" id="molecule">
+      <svg id="bonds" aria-hidden="true"></svg>
       <div class="avatar" id="avatar"><span></span></div>
+    </div>
+    <p class="mol-hint">Bir malzemeye dokun, tarifi gelsin.</p>
+    <header class="profile">
       <h1 id="name">Gözde ÖZTÜRK AYDOĞDU</h1>
       <p class="handle" id="handle">@gozdeoztuuurk</p>
       <p class="tagline" id="tagline"></p>
@@ -29,7 +33,7 @@
     <footer class="foot">🌻 <span id="year"></span> · <span id="foot-handle"></span></footer>
   </main>
 
-  <script src="assets/common.js?v=4"></script>
+  <script src="assets/common.js?v=5"></script>
   <script>
     (async () => {
       const { icons, esc } = Site;
@@ -44,25 +48,30 @@
       document.getElementById('foot-handle').textContent = '@' + site.handle;
       document.getElementById('mail').href = `mailto:${site.email}`;
 
-      const btn = ({ href, cls = '', chip, icon, title, sub, external }) => `
+      const btn = ({ href, cls, icon, title, sub, dishes, external }) => `
         <a class="link-btn ${cls}" href="${esc(href)}"${external ? ' target="_blank" rel="noopener"' : ''}>
-          <span class="chip ${chip}">${icon}</span>
+          ${dishes ? `<span class="dishes">${dishes.map((id) => `<img src="assets/recipes/${id}.jpg" alt="">`).join('')}</span>` : icon}
           <span class="txt"><span class="ttl">${esc(title)}</span>${sub ? `<span class="sub">${esc(sub)}</span>` : ''}</span>
           <span class="arr">${icons.arrow}</span>
         </a>`;
 
-      // Order requested by Gözde: stats, map, socials, then the collab form last.
+      // Recipes lead; the rest keeps the order Gözde asked for: stats, map, socials, collab form last.
       const items = [
-        { href: 'media-kit/', chip: 'sun', icon: icons.chart, title: 'Media Kit · İstatistikler' },
-        { href: 'harita/', chip: 'leaf', icon: icons.pin, title: 'Mekan Haritası · Yerel Rehber Önerilerim' },
+        {
+          href: 'tarifler/', cls: 'c-recipes', title: 'Tarifler', sub: 'Hamur işleri, tatlılar, sebzeliler',
+          dishes: ['soganli-pogaca', 'cikolatali-hurma-tatlisi', 'brokoli-graten'],
+        },
+        { href: 'media-kit/', cls: 'c-lav', icon: icons.chart, title: 'Media Kit · İstatistikler' },
+        { href: 'harita/', cls: 'c-leaf', icon: icons.pin, title: 'Mekan Haritası · Yerel Rehber Önerilerim' },
         ...site.socials.map((s) => ({
-          href: s.url, external: true, chip: Site.platformChip[s.type] || 'plain',
+          href: s.url, external: true, cls: `c-${Site.platformChip[s.type] || 'plain'}`,
           icon: icons[s.type] || icons.link, title: s.label,
         })),
-        { href: 'is-birligi/', cls: 'primary', chip: '', icon: icons.spark, title: 'İş birliği için yaz' },
+        { href: 'is-birligi/', cls: 'c-collab', icon: icons.spark, title: 'İş birliği için yaz' },
       ];
       document.getElementById('links').innerHTML = items.map(btn).join('');
     })();
   </script>
+  <script src="assets/molecule.js?v=5"></script>
 </body>
 </html>

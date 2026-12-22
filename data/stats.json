@@ -207,7 +207,8 @@
       "likes": 748,
       "comments": 161,
       "shares": 1400,
-      "saves": 977
+      "saves": 977,
+      "image": "assets/covers/DgnBSJ0SKSV.jpg"
     },
     {
       "title": "Ankara'nın En İyi 5 Dönercisi · Mutlu Lokantası Çankaya",
@@ -217,7 +218,8 @@
       "shares": 713,
       "saves": 719,
       "follows": 146,
-      "url": "https://www.instagram.com/reel/DgDL0uhS7hK/"
+      "url": "https://www.instagram.com/reel/DgDL0uhS7hK/",
+      "image": "assets/covers/DgDL0uhS7hK.jpg"
     },
     {
       "title": "Ankara'nın En İyi 5 Dönercisi · Azim Beşiktaş Döner",
@@ -227,7 +229,8 @@
       "likes": 582,
       "saves": 789,
       "follows": 111,
-      "url": "https://www.instagram.com/reel/DfxKPRny8W9/"
+      "url": "https://www.instagram.com/reel/DfxKPRny8W9/",
+      "image": "assets/covers/DfxKPRny8W9.jpg"
     },
     {
       "title": "Nohuttan Unsuz & Glutensiz Ekmek",
@@ -236,7 +239,8 @@
       "likes": 351,
       "comments": 22,
       "shares": 109,
-      "saves": 870
+      "saves": 870,
+      "image": "assets/covers/DYFVzJno3uJ.jpg"
     },
     {
       "title": "Ankara'nın En İyi 5 Dönercisi · Çankaya Lokantası",
@@ -245,7 +249,8 @@
       "likes": 634,
       "comments": 175,
       "shares": 530,
-      "saves": 643
+      "saves": 643,
+      "image": "assets/covers/DgU_rFjRGrV.jpg"
     },
     {
       "title": "Unsuz Mercimek Ekmeği · Protein Deposu",
@@ -254,7 +259,8 @@
       "likes": 545,
       "comments": 31,
       "shares": 176,
-      "saves": 1300
+      "saves": 1300,
+      "image": "assets/covers/DX3xEIOo2e8.jpg"
     }
   ],
   "series": [
@@ -291,6 +297,38 @@
           "image": "assets/covers/Dg5Cz4iScNT.jpg",
           "url": "https://www.instagram.com/reel/Dg5Cz4iScNT/"
         }
+      ],
+      "items": [
+        {
+          "title": "Azim Beşiktaş Döner",
+          "url": "https://www.instagram.com/reel/DfxKPRny8W9/",
+          "image": "assets/covers/DfxKPRny8W9.jpg",
+          "views": 128000
+        },
+        {
+          "title": "Mutlu Lokantası",
+          "url": "https://www.instagram.com/reel/DgDL0uhS7hK/",
+          "image": "assets/covers/DgDL0uhS7hK.jpg",
+          "views": 153000
+        },
+        {
+          "title": "Çankaya Lokantası",
+          "url": "https://www.instagram.com/reel/DgU_rFjRGrV/",
+          "image": "assets/covers/DgU_rFjRGrV.jpg",
+          "views": 82000
+        },
+        {
+          "title": "Cici Piknik",
+          "url": "https://www.instagram.com/reel/DgnBSJ0SKSV/",
+          "image": "assets/covers/DgnBSJ0SKSV.jpg",
+          "views": 196000
+        },
+        {
+          "title": "Karagedik Lokantası",
+          "url": "https://www.instagram.com/reel/Dg5Cz4iScNT/",
+          "image": "assets/covers/Dg5Cz4iScNT.jpg",
+          "views": 16901
+        }
       ]
     },
     {
@@ -326,6 +364,60 @@
           "image": "assets/covers/DbYfnZbORfR.jpg",
           "url": "https://www.instagram.com/reel/DbYfnZbORfR/"
         }
+      ],
+      "items": [
+        {
+          "title": "Nohut Ekmeği",
+          "url": "https://www.instagram.com/reel/DYFVzJno3uJ/",
+          "image": "assets/covers/DYFVzJno3uJ.jpg",
+          "views": 87000
+        },
+        {
+          "title": "Mercimek Ekmeği",
+          "url": "https://www.instagram.com/reel/DX3xEIOo2e8/",
+          "image": "assets/covers/DX3xEIOo2e8.jpg",
+          "views": 79000
+        },
+        {
+          "title": "Nohut Poğaça",
+          "url": "https://www.instagram.com/reel/DbYfnZbORfR/",
+          "image": "assets/covers/DbYfnZbORfR.jpg",
+          "views": 26000
+        },
+        {
+          "title": "Tatlı Patatesli Brownie",
+          "url": "https://www.instagram.com/reel/Da0cfmIu_PJ/",
+          "image": "assets/covers/Da0cfmIu_PJ.jpg",
+          "views": 18000
+        },
+        {
+          "title": "Karamelize Soğanlı Poğaça",
+          "url": "https://www.instagram.com/reel/Df46nrGRe1u/",
+          "image": "assets/covers/Df46nrGRe1u.jpg",
+          "views": 9600
+        },
+        {
+          "title": "Kinoalı Ekmek",
+          "url": "https://www.tiktok.com/@gozde.cooks/video/7659001590392704277",
+          "image": "assets/covers/tt-7659001590392704277.jpg",
+          "views": 8800
+        },
+        {
+          "title": "Rafine Şekersiz Tatlı",
+          "views": 71082
+        },
+        {
+          "title": "Hindistan Cevizi Ekmeği",
+          "views": 26055
+        },
+        {
+          "title": "Kabak Spagetti",
+          "views": 15053
+        },
+        {
+          "title": "Pırasalı Ekmek",
+          "views": 8000
+        }
       ]
     },
     {
@@ -350,16 +442,62 @@
       "badge": "En çok izlenen: Pancar Tarifi · 68 B",
       "covers": [
         {
-          "image": "assets/covers/DfCz_z1SnKc.jpg",
-          "url": "https://www.instagram.com/reel/DfCz_z1SnKc/"
-        },
-        {
           "image": "assets/covers/DeewymmyNn3.jpg",
           "url": "https://www.instagram.com/reel/DeewymmyNn3/"
         },
         {
           "image": "assets/covers/DZ7y-nyOqWz.jpg",
           "url": "https://www.instagram.com/reel/DZ7y-nyOqWz/"
+        },
+        {
+          "image": "assets/covers/DaN037iojfP.jpg",
+          "url": "https://www.instagram.com/reel/DaN037iojfP/"
+        }
+      ],
+      "items": [
+        {
+          "title": "Pancarlı Enginar",
+          "url": "https://www.instagram.com/reel/DeewymmyNn3/",
+          "image": "assets/covers/DeewymmyNn3.jpg",
+          "views": 68789
+        },
+        {
+          "title": "Çıtır Kabak Halkaları",
+          "url": "https://www.instagram.com/reel/DZ7y-nyOqWz/",
+          "image": "assets/covers/DZ7y-nyOqWz.jpg",
+          "views": 39453
+        },
+        {
+          "title": "100 Kişilik Aşure",
+          "url": "https://www.instagram.com/reel/DaN037iojfP/",
+          "image": "assets/covers/DaN037iojfP.jpg",
+          "views": 14100
+        },
+        {
+          "title": "Glutensiz Mayasız Ekmek",
+          "url": "https://www.instagram.com/reel/DcY3fQ0Ol1g/",
+          "image": "assets/covers/DcY3fQ0Ol1g.jpg",
+          "views": 13000
+        },
+        {
+          "title": "Yoğurtlu Fit Coco Toplar",
+          "views": 22344
+        },
+        {
+          "title": "Keto Ekmek",
+          "views": 21860
+        },
+        {
+          "title": "Fit Mug Cake",
+          "views": 21006
+        },
+        {
+          "title": "İncirli Nohut Keki",
+          "views": 15000
+        },
+        {
+          "title": "Tavada Muzlu Kek",
+          "views": 12000
         }
       ]
     },
@@ -367,17 +505,6 @@
       "title": "Karadağ",
       "emoji": "🇲🇪",
       "description": "Kotor Körfezi'nden dağ köylerine Karadağ'ın lezzetleri ve rotaları.",
-      "videos": [
-        "https://www.instagram.com/reel/C0PNBZeohAa/",
-        "https://www.instagram.com/reel/Cy5RiDQInOW/",
-        "https://www.instagram.com/reel/Cy0GY-toI9Y/",
-        "https://www.instagram.com/reel/CyvTQqTIphQ/",
-        "https://www.instagram.com/reel/CyiaHanoA5N/",
-        "https://www.instagram.com/reel/CyWwzBfoZHj/",
-        "https://www.instagram.com/reel/CyQ4RU9oMmb/",
-        "https://www.instagram.com/reel/CyL9giSI20w/",
-        "https://www.instagram.com/reel/CyLAxe7oZxa/"
-      ],
       "metrics": [
         {
           "label": "Video",
@@ -398,19 +525,59 @@
           "image": "assets/covers/Cy0GY-toI9Y.jpg",
           "url": "https://www.instagram.com/reel/Cy0GY-toI9Y/"
         }
+      ],
+      "items": [
+        {
+          "title": "Karadağ · 1",
+          "url": "https://www.instagram.com/reel/C0PNBZeohAa/",
+          "image": "assets/covers/C0PNBZeohAa.jpg"
+        },
+        {
+          "title": "Karadağ · 2",
+          "url": "https://www.instagram.com/reel/Cy5RiDQInOW/",
+          "image": "assets/covers/Cy5RiDQInOW.jpg"
+        },
+        {
+          "title": "Karadağ · 3",
+          "url": "https://www.instagram.com/reel/Cy0GY-toI9Y/",
+          "image": "assets/covers/Cy0GY-toI9Y.jpg"
+        },
+        {
+          "title": "Karadağ · 4",
+          "url": "https://www.instagram.com/reel/CyvTQqTIphQ/",
+          "image": "assets/covers/CyvTQqTIphQ.jpg"
+        },
+        {
+          "title": "Karadağ · 5",
+          "url": "https://www.instagram.com/reel/CyiaHanoA5N/",
+          "image": "assets/covers/CyiaHanoA5N.jpg"
+        },
+        {
+          "title": "Karadağ · 6",
+          "url": "https://www.instagram.com/reel/CyWwzBfoZHj/",
+          "image": "assets/covers/CyWwzBfoZHj.jpg"
+        },
+        {
+          "title": "Karadağ · 7",
+          "url": "https://www.instagram.com/reel/CyQ4RU9oMmb/",
+          "image": "assets/covers/CyQ4RU9oMmb.jpg"
+        },
+        {
+          "title": "Karadağ · 8",
+          "url": "https://www.instagram.com/reel/CyL9giSI20w/",
+          "image": "assets/covers/CyL9giSI20w.jpg"
+        },
+        {
+          "title": "Karadağ · 9",
+          "url": "https://www.instagram.com/reel/CyLAxe7oZxa/",
+          "image": "assets/covers/CyLAxe7oZxa.jpg"
+        }
       ]
     },
     {
       "title": "Sri Lanka",
       "emoji": "🇱🇰",
       "description": "Şelaleler, tapınaklar, filler ve tropik mutfak.",
-      "videos": [
-        "https://www.instagram.com/reel/C_QEuBvIBgG/",
-        "https://www.instagram.com/reel/C_uqbZWIqxH/",
-        "https://www.instagram.com/reel/C_BWSTToBE8/",
-        "https://www.instagram.com/reel/C--SWJFoX4Q/",
-        "https://www.instagram.com/reel/C-3A6KoI_06/"
-      ],
       "metrics": [
         {
           "label": "Video",
@@ -430,6 +597,33 @@
         {
           "image": "assets/covers/C_BWSTToBE8.jpg",
           "url": "https://www.instagram.com/reel/C_BWSTToBE8/"
+        }
+      ],
+      "items": [
+        {
+          "title": "Sri Lanka · 1",
+          "url": "https://www.instagram.com/reel/C_QEuBvIBgG/",
+          "image": "assets/covers/C_QEuBvIBgG.jpg"
+        },
+        {
+          "title": "Sri Lanka · 2",
+          "url": "https://www.instagram.com/reel/C_uqbZWIqxH/",
+          "image": "assets/covers/C_uqbZWIqxH.jpg"
+        },
+        {
+          "title": "Sri Lanka · 3",
+          "url": "https://www.instagram.com/reel/C_BWSTToBE8/",
+          "image": "assets/covers/C_BWSTToBE8.jpg"
+        },
+        {
+          "title": "Sri Lanka · 4",
+          "url": "https://www.instagram.com/reel/C--SWJFoX4Q/",
+          "image": "assets/covers/C--SWJFoX4Q.jpg"
+        },
+        {
+          "title": "Sri Lanka · 5",
+          "url": "https://www.instagram.com/reel/C-3A6KoI_06/",
+          "image": "assets/covers/C-3A6KoI_06.jpg"
         }
       ]
     }

@@ -7,6 +7,7 @@ Plain static HTML/CSS/JS, no build step. All content lives in `data/*.json`.
 |---|---|---|
 | Link page | `/` | `data/site.json` |
 | Media kit | `/media-kit/` | `data/stats.json` |
+| Recipes | `/tarifler/` | `data/recipes.json` |
 | Place map | `/harita/` | `data/places.json` |
 | Collaboration form | `/is-birligi/` | `data/site.json` (`email`, `formEndpoint`) |
 

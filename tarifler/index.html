@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="tr" data-base="..">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarifler · Gözde Öztürk Aydoğdu</title>
+  <meta name="description" content="Gözde Öztürk Aydoğdu’dan glutensiz ekmekler, poğaçalar, tatlılar ve sebzeli tarifler: malzemesi, derecesi ve süresiyle.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌻</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css?v=5">
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="../" id="back"></a>
+    <header class="page-head">
+      <h1>Tarifler</h1>
+      <p>Laboratuvardaki titizlikle ölçülen, mutfakta pişen tarifler. Malzemesi, derecesi ve süresi yanında.</p>
+    </header>
+    <div class="cats" id="cats" role="group" aria-label="Tarif kategorileri"></div>
+    <section class="pantry" aria-labelledby="pantry-h">
+      <h2 id="pantry-h">Evde ne var?</h2>
+      <p>Malzemeleri seç, yapabileceğin tarifler öne gelsin.</p>
+      <div class="items" id="pantry"></div>
+    </section>
+    <div class="list-head" id="list-head">
+      <h2 id="count" aria-live="polite"></h2>
+      <label class="switch"><input type="checkbox" role="switch" id="gf"> Yalnız glutensiz</label>
+    </div>
+    <div class="recipes" id="list"><p class="empty">Tarifler yükleniyor…</p></div>
+    <p class="gf-note">“Glutensiz” etiketi tarifte kullanılan malzemelere göredir. Çölyak hastasıysan un, yulaf ve kabartma tozu gibi paketli ürünlerin üzerinde de glutensiz ibaresini kontrol et.</p>
+  </main>
+  <dialog class="sheet" id="sheet" aria-labelledby="r-title"></dialog>
+  <div class="timer-bar" id="timer" role="timer" hidden><span class="tn"></span><b></b><button type="button">Durdur</button></div>
+
+  <script src="../assets/common.js?v=5"></script>
+  <script>
+    (async () => {
+      const { esc, icons } = Site;
+      const $ = (id) => document.getElementById(id);
+      $('back').innerHTML = `${icons.back} Ana sayfa`;
+      const data = await Site.json('recipes.json');
+      const byId = Object.fromEntries(data.recipes.map((r) => [r.id, r]));
+      const state = { cat: null, keys: new Set(), gf: false };
+      const GLUTEN = { free: '✓ Glutensiz', flourless: 'Unsuz', contains: 'Gluten içerir' };
+      const badge = (r) => `<span class="gf-badge ${r.gluten}">${GLUTEN[r.gluten]}</span>`;
+      const cook = (r) => [r.temp && `<b>${esc(r.temp)}</b>`, r.time && `<b>${esc(r.time)}</b>`, !r.time && r.until && esc(r.until.toLocaleLowerCase('tr-TR'))].filter(Boolean).join(' · ');
+
+      // ---- Three category tiles ----
+      const FACE = { hamur: 'soganli-pogaca', tatli: 'cikolatali-hurma-tatlisi', sebze: 'brokoli-graten' };
+      $('cats').innerHTML = data.categories.map((c) => `
+        <button type="button" class="cat ${c.color}" data-cat="${c.id}" aria-pressed="false">
+          <span class="t">${esc(c.title)}</span><span>${esc(c.desc)}</span>
+          <span class="n">${data.recipes.filter((r) => r.category === c.id).length} tarif</span>
+          <img class="dish" src="../${byId[FACE[c.id]].image}" alt="">
+        </button>`).join('');
+
+      // ---- Pantry ----
+      const uses = (k) => data.recipes.filter((r) => r.keys.includes(k)).length;
+      $('pantry').innerHTML = Object.entries(data.pantry).filter(([k]) => uses(k)).map(([k, em]) =>
+        `<button type="button" class="ing" data-key="${esc(k)}" aria-pressed="false"><span aria-hidden="true">${em}</span>${esc(k)}</button>`).join('');
+
+      function render() {
+        const hits = (r) => r.keys.filter((k) => state.keys.has(k));
+        const shown = data.recipes
+          .filter((r) => (!state.cat || r.category === state.cat) && (!state.gf || r.gluten === 'free') && (!state.keys.size || hits(r).length))
+          .sort((a, b) => hits(b).length - hits(a).length);
+        document.querySelectorAll('.cat').forEach((b) => b.setAttribute('aria-pressed', b.dataset.cat === state.cat));
+        $('cats').classList.toggle('picked', !!state.cat);
+        document.querySelectorAll('.ing').forEach((b) => b.setAttribute('aria-pressed', state.keys.has(b.dataset.key)));
+        $('gf').checked = state.gf;
+        const cat = data.categories.find((c) => c.id === state.cat);
+        $('count').textContent = `${cat ? cat.title : state.keys.size || state.gf ? 'Eşleşen tarifler' : 'Tüm tarifler'} (${shown.length})`;
+        $('list').innerHTML = shown.length ? shown.map((r) => `
+          <a class="recipe" href="#${r.id}">
+            <span class="pic"><img src="../${esc(r.image)}" alt="" loading="lazy">${badge(r)}
+              ${state.keys.size > 1 ? `<span class="hit">${hits(r).length}/${state.keys.size} malzeme</span>` : ''}</span>
+            <h3>${esc(r.title)}</h3>
+            <span class="cook">${esc(r.where)}${cook(r) ? ` · ${cook(r)}` : ''}</span>
+          </a>`).join('') : '<p class="empty">Bu seçimle eşleşen tarif yok. Bir malzemeyi kaldırmayı dene.</p>';
+      }
+      const toList = (jump) => $('list-head').scrollIntoView({ behavior: jump || matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
+      $('cats').addEventListener('click', (e) => {
+        const b = e.target.closest('.cat'); if (!b) return;
+        state.cat = state.cat === b.dataset.cat ? null : b.dataset.cat;
+        render(); if (state.cat) toList();
+      });
+      $('pantry').addEventListener('click', (e) => {
+        const b = e.target.closest('.ing'); if (!b) return;
+        const k = b.dataset.key; state.keys.has(k) ? state.keys.delete(k) : state.keys.add(k); render();
+      });
+      $('gf').addEventListener('change', (e) => { state.gf = e.target.checked; render(); });
+
+      // ---- Recipe sheet, addressed by #recipe-id so every recipe can be shared ----
+      const sheet = $('sheet');
+      const lower = (s) => s.toLocaleLowerCase('tr-TR');
+      function open(r) {
+        const spec = [['Nerede', r.where], r.temp && ['Derece', r.temp], (r.time || r.until) && ['Süre', r.time || r.until]].filter(Boolean);
+        const extra = (r.badges || []).filter((b) => lower(b) !== lower(GLUTEN[r.gluten]));
+        sheet.innerHTML = `
+          <button class="sheet-close" type="button" aria-label="Kapat">✕</button>
+          <div class="sheet-pad"><div class="rd">
+            <div class="side"><div class="pic"><img src="../${esc(r.image)}" alt="${esc(r.title)}">
+              <a class="btn watch" href="${esc(r.video)}" target="_blank" rel="noopener">Videoyu izle</a></div></div>
+            <div>
+              <div class="badges">${badge(r)}${extra.map((b) => `<span class="tag">${esc(b)}</span>`).join('')}</div>
+              <h2 id="r-title">${esc(r.title)}</h2>
+              <p class="intro">${esc(r.intro || '')}</p>
+              <div class="spec">${spec.map(([l, v]) => `<div><span>${l}</span><b>${esc(v)}</b></div>`).join('')}</div>
+              <h3>Malzemeler</h3>
+              <ul class="check">${r.ingredients.map((i) => `<li><label><input type="checkbox"><span>${esc(i)}</span></label></li>`).join('')}</ul>
+              <h3>Yapılışı</h3>
+              <ol class="steps">${r.steps.map((s) => `<li><span>${esc(s)}</span></li>`).join('')}</ol>
+              ${r.tip ? `<p class="tip"><b>Püf noktası:</b> ${esc(r.tip)}</p>` : ''}
+              <div class="acts">
+                ${r.timer ? `<button type="button" class="btn dark" data-timer="${r.timer}">${r.timer} dk sayacı başlat</button>` : ''}
+                <button type="button" class="btn ghost" data-share>Tarifi paylaş</button>
+              </div>
+            </div>
+          </div></div>`;
+        sheet.dataset.id = r.id;
+        document.title = `${r.title} · Gözde Öztürk Aydoğdu`;
+        if (!sheet.open) sheet.showModal();
+        sheet.scrollTop = 0;
+      }
+      let opened = false; // true when the sheet was reached from this page, so closing can go back
+      const close = () => { if (opened) history.back(); else { history.replaceState(null, '', location.pathname); route(); } };
+      sheet.addEventListener('cancel', (e) => { e.preventDefault(); close(); });
+      sheet.addEventListener('click', async (e) => {
+        if (e.target === sheet || e.target.closest('.sheet-close')) return close();
+        const r = byId[sheet.dataset.id];
+        const t = e.target.closest('[data-timer]');
+        if (t) { startTimer(+t.dataset.timer, r.title); return; }
+        const b = e.target.closest('[data-share]');
+        if (b) {
+          const url = location.href;
+          try {
+            if (navigator.share) await navigator.share({ title: r.title, url });
+            else { await navigator.clipboard.writeText(url); b.textContent = 'Bağlantı kopyalandı'; }
+          } catch (err) { if (err.name !== 'AbortError') b.textContent = 'Paylaşılamadı, adresi kopyala'; }
+        }
+      });
+      $('list').addEventListener('click', (e) => { if (e.target.closest('.recipe')) opened = true; });
+      function route() {
+        const h = decodeURIComponent(location.hash.slice(1));
+        if (byId[h]) return open(byId[h]);
+        opened = false;
+        document.title = 'Tarifler · Gözde Öztürk Aydoğdu';
+        if (sheet.open) sheet.close();
+        const [k, v] = h.split('=');
+        if (k === 'malzeme' && data.recipes.some((r) => r.keys.includes(v))) { state.keys = new Set([v]); render(); toList(true); }
+        if (k === 'kategori' && data.categories.some((c) => c.id === v)) { state.cat = v; render(); toList(true); }
+      }
+      addEventListener('hashchange', route);
+
+      // ---- Kitchen timer ----
+      const bar = $('timer');
+      let tick, audio;
+      const beep = () => [0, .35, .7].forEach((d) => {
+        const o = audio.createOscillator(), g = audio.createGain();
+        o.frequency.value = 880; g.gain.value = .18; o.connect(g).connect(audio.destination);
+        o.start(audio.currentTime + d); o.stop(audio.currentTime + d + .2);
+      });
+      function startTimer(min, title) {
+        clearInterval(tick);
+        audio ||= new AudioContext(); audio.resume();
+        const until = Date.now() + min * 60000;
+        bar.classList.remove('done'); bar.querySelector('.tn').textContent = title; bar.querySelector('button').textContent = 'Durdur';
+        const paint = () => {
+          const s = Math.max(0, Math.round((until - Date.now()) / 1000));
+          bar.querySelector('b').textContent = `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
+          if (!s) { clearInterval(tick); bar.classList.add('done'); bar.querySelector('.tn').textContent = `${title}: süre doldu`; bar.querySelector('button').textContent = 'Tamam'; beep(); }
+        };
+        paint(); tick = setInterval(paint, 500); bar.hidden = false;
+        sheet.append(bar); // a modal dialog covers the page, so the bar has to live inside it while open
+      }
+      sheet.addEventListener('close', () => document.body.append(bar));
+      bar.querySelector('button').addEventListener('click', () => { clearInterval(tick); bar.hidden = true; });
+
+      render();
+      route();
+    })().catch((e) => { document.getElementById('list').innerHTML = `<p class="empty">Tarifler yüklenemedi: ${Site.esc(e.message)}</p>`; });
+  </script>
+</body>
+</html>

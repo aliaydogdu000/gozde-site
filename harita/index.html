@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mekan Haritası · @gozdeoztuuurk</title>
   <meta name="description" content="Gittiğim, beğendiğim ve glutensiz seçeneği olan mekanlar; seyahat rehberleri.">
-  <meta name="theme-color" content="#fdf6f1">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌻</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-  <link rel="stylesheet" href="../assets/style.css?v=4">
+  <link rel="stylesheet" href="../assets/style.css?v=5">
 </head>
 <body>
   <main class="wrap">
@@ -30,7 +30,7 @@
   </main>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-  <script src="../assets/common.js?v=4"></script>
+  <script src="../assets/common.js?v=5"></script>
   <script>
     (async () => {
       const { esc, icons } = Site;
@@ -69,8 +69,8 @@
 
       const popup = (p) => `
         <b>${esc(p.name)}</b><br>
-        <span style="color:#6f665a">${esc(p.city)} · ${esc(seriesById[p.series]?.title || '')}</span>
-        ${p.glutenFree ? '<br><span style="color:#3d5626;font-weight:600">✓ Glutensiz seçenek var</span>' : ''}
+        <span style="color:#655c7a">${esc(p.city)} · ${esc(seriesById[p.series]?.title || '')}</span>
+        ${p.glutenFree ? '<br><span style="color:#006b43;font-weight:600">✓ Glutensiz seçenek var</span>' : ''}
         ${p.note ? `<br>${esc(p.note)}` : ''}
         <br><a href="${esc(mapsUrl(p))}" target="_blank" rel="noopener">Yol tarifi</a>${p.video ? ` · <a href="${esc(p.video)}" target="_blank" rel="noopener">Videoyu izle</a>` : ''}`;
 
@@ -78,7 +78,7 @@
       for (const p of places) {
         const m = L.circleMarker([p.lat, p.lng], {
           radius: 8, weight: 2, color: '#ffffff', fillOpacity: 1,
-          fillColor: p.glutenFree ? '#5fae82' : '#e07a9b',
+          fillColor: p.glutenFree ? '#008050' : '#ec1577',
         }).bindPopup(popup(p), { maxWidth: 240, autoPanPadding: [16, 16] });
         markers.set(p.id, m);
       }

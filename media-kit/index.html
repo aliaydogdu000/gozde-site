@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Media Kit · Gözde Öztürk Aydoğdu</title>
   <meta name="description" content="@gozdeoztuuurk media kit: takipçi, izlenme, etkileşim, kitle ve seri performansı.">
-  <meta name="theme-color" content="#fdf6f1">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌻</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=4">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css?v=5">
 </head>
 <body>
   <main class="wrap" id="app">
@@ -18,7 +18,7 @@
     <p class="muted">Yükleniyor…</p>
   </main>
 
-  <script src="../assets/common.js?v=4"></script>
+  <script src="../assets/common.js?v=5"></script>
   <script>
     const MONTHS = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
 
@@ -64,7 +64,7 @@
       <div class="box stat"><span class="v">${Site.esc(m.display ?? Site.format(m.value, m.type))}</span><span class="l">${Site.esc(m.label)}</span></div>`).join('')}</div>`;
 
     // Age distribution as a donut; gender split sits in the middle.
-    const AGE_COLORS = ['var(--butter)', 'var(--sun)', 'var(--berry)', 'var(--lav)', 'var(--leaf)', '#9fbde0'];
+    const AGE_COLORS = ['var(--butter)', 'var(--sun)', 'var(--berry)', 'var(--lav)', 'var(--sky)', 'var(--leaf)'];
     function ageDonut(a) {
       const R = 80, C = 2 * Math.PI * R, total = a.ages.reduce((t, x) => t + x.pct, 0);
       let off = 0;
@@ -162,30 +162,20 @@
         ${s.topReels?.length ? `
         <section class="section">
           <h2>Öne çıkan Reels</h2>
-          <p class="lead">En çok izlenen videolarım</p>
-          <div class="reel-list">${s.topReels.map((r, i) => `
-            <article class="card reel">
-              <span class="rank">${i + 1}</span>
-              <div class="reel-body">
-                <h3>${esc(r.title)}</h3>
-                ${r.tag ? `<span class="tag">${esc(r.tag)}</span>` : ''}
-                ${r.url ? `<a class="watch" href="${esc(r.url)}" target="_blank" rel="noopener">İzle →</a>` : ''}
-                ${r.views != null ? `<div class="reel-stats">
-                  <span><b>${Site.compact(r.views)}</b> izlenme</span>
-                  ${r.comments != null ? `<span><b>${Site.number(r.comments)}</b> yorum</span>` : ''}
-                  ${r.shares != null ? `<span><b>${Site.compact(r.shares)}</b> paylaşım</span>` : ''}
-                  ${r.saves != null ? `<span><b>${Site.compact(r.saves)}</b> kaydetme</span>` : ''}
-                  ${r.follows != null ? `<span><b>+${Site.number(r.follows)}</b> takipçi</span>` : ''}
-                </div>` : ''}
-              </div>
-            </article>`).join('')}
+          <p class="lead">En çok izlenen videolarım. Kapaktaki sayı izlenme.</p>
+          <div class="reel-strip">${s.topReels.map((r) => `
+            <a class="reel-tile" href="${esc(r.url)}" target="_blank" rel="noopener">
+              <span class="pic"><img src="../${esc(r.image)}" alt="" loading="lazy"><span class="num">${Site.compact(r.views)}</span></span>
+              <span class="nm">${esc(r.title.split(' · ')[r.title.startsWith("Ankara'nın En İyi") ? 1 : 0])}</span>
+              <span class="st">${[[r.comments, 'yorum'], [r.shares, 'paylaşım'], [r.saves, 'kaydetme']].filter(([v]) => v != null).map(([v, l]) => `${Site.compact(v)} ${l}`).join(' · ')}</span>
+            </a>`).join('')}
           </div>
         </section>` : ''}
 
         <section class="section">
           <h2>Serilerimiz</h2>
           <p class="lead">Düzenli üretilen içerik serileri ve performansları</p>
-          <div class="series-grid">${s.series.map((x) => `
+          <div class="series-grid">${s.series.map((x, si) => `
             <article class="series-card">
               ${x.covers?.length ? `<div class="covers">${x.covers.map((c) => `
                 <a href="${esc(c.url)}" target="_blank" rel="noopener"><img src="../${esc(c.image)}" alt="${esc(x.title)} videosu" loading="lazy"></a>`).join('')}
@@ -194,8 +184,10 @@
               <div class="series-body">
                 <h3>${esc(x.title)} <span>${esc(x.emoji || '')}</span></h3>
                 <p>${esc(x.description)}</p>
-                ${x.metrics?.length ? `<div class="series-stats">${x.metrics.map((m) => `
-                  <div><b>${esc(m.display ?? Site.format(m.value, m.type))}</b><span>${esc(m.label)}</span></div>`).join('')}</div>` : ''}
+                ${x.metrics?.length ? `<div class="series-stats">${x.metrics.map((m) => {
+                  const cell = `<b>${esc(m.display ?? Site.format(m.value, m.type))}</b><span>${esc(m.label)}</span>`;
+                  return m.label === 'Video' && x.items ? `<button type="button" data-series="${si}" aria-haspopup="dialog"><b>${esc(m.value)} video</b><span>Hepsini gör →</span></button>` : `<div>${cell}</div>`;
+                }).join('')}</div>` : ''}
                 ${x.badge ? `<span class="pill leaf">${esc(x.badge)}</span>` : ''}
               </div>
             </article>`).join('')}
@@ -226,7 +218,33 @@
         </div>
 
         <p class="updated">Son güncelleme: ${updated}</p>
+        <dialog class="sheet" id="sheet" aria-labelledby="sheet-title"></dialog>
       `;
+
+      // "10 video" on a series card opens every video in that series.
+      const sheet = document.getElementById('sheet');
+      app.addEventListener('click', (e) => {
+        const b = e.target.closest('[data-series]');
+        if (!b) return;
+        const x = s.series[b.dataset.series];
+        const linked = x.items.filter((i) => i.url), rest = x.items.filter((i) => !i.url);
+        sheet.innerHTML = `
+          <button class="sheet-close" type="button" aria-label="Kapat">✕</button>
+          <div class="sheet-pad">
+            <h2 id="sheet-title">${esc(x.title)} ${esc(x.emoji || '')}</h2>
+            <p class="muted" style="margin:0">${x.items.length} video. İzlemek için kapağa dokun.</p>
+            <div class="video-grid">${linked.map((i) => `
+              <a class="reel-tile" href="${esc(i.url)}" target="_blank" rel="noopener">
+                <span class="pic"><img src="../${esc(i.image)}" alt="" loading="lazy">${i.views ? `<span class="num">${Site.compact(i.views)}</span>` : ''}</span>
+                <span class="nm">${esc(i.title)}</span>
+              </a>`).join('')}
+            </div>
+            ${rest.length ? `<p class="other-videos"><b>Serinin diğer videoları:</b> ${rest.map((i) => `${esc(i.title)} (${Site.compact(i.views)})`).join(', ')}. <a href="https://www.instagram.com/${esc(site.handle)}/reels/" target="_blank" rel="noopener">Instagram'da gör →</a></p>` : ''}
+          </div>`;
+        sheet.showModal();
+        sheet.scrollTop = 0;
+      });
+      sheet.addEventListener('click', (e) => { if (e.target === sheet || e.target.closest('.sheet-close')) sheet.close(); });
       Site.avatar(document.getElementById('avatar'), site);
     })().catch((e) => {
       document.getElementById('app').innerHTML = `<a class="back" href="../">← Ana sayfa</a><p class="empty">Veri yüklenemedi: ${Site.esc(e.message)}</p>`;

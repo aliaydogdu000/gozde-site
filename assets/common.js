@@ -40,6 +40,7 @@ window.Site = (() => {
     back: svg('<path d="M15 6l-6 6 6 6"/>'),
     search: svg('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'),
     chev: svg('<path d="m6 9 6 6 6-6"/>'),
+    pot: svg('<path d="M4 10h16v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM2 10h20M9 6V4M15 6V4M12 6V3"/>'),
     link: svg('<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>'),
   };
   icons.maps = icons.pin;
