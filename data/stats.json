@@ -1,17 +1,17 @@
 {
   "sample": false,
-  "updated": "2026-11-30",
-  "period": "1 Eylül – 29 Kasım 2026",
-  "growth90": 999,
+  "updated": "2026-12-22",
+  "period": "23 Eylül – 21 Aralık 2026",
+  "growth90": 1227,
   "headline": [
     {
       "label": "Toplam takipçi",
-      "value": 3989,
+      "value": 4247,
       "type": "number"
     },
     {
       "label": "Toplam Reels izlenme · 90 gün",
-      "value": 478675
+      "value": 689877
     },
     {
       "label": "Ortalama izlenme / video",
@@ -19,7 +19,7 @@
     },
     {
       "label": "Toplam içerik",
-      "value": 260,
+      "value": 270,
       "type": "number"
     }
   ],
@@ -31,17 +31,17 @@
       "metrics": [
         {
           "label": "Takipçi",
-          "value": 3811,
+          "value": 4069,
           "type": "number"
         },
         {
           "label": "Etkileşim / erişim",
-          "value": 7.4,
+          "value": 5.6,
           "type": "pct"
         },
         {
           "label": "Gönderi",
-          "value": 252,
+          "value": 262,
           "type": "number"
         }
       ],
@@ -94,28 +94,28 @@
   "last90": [
     {
       "label": "İzlenme",
-      "value": 478675
+      "value": 689877
     },
     {
       "label": "Beğeni",
-      "value": 11961
+      "value": 12296
     },
     {
       "label": "Yorum",
-      "value": 735,
+      "value": 936,
       "type": "number"
     },
     {
       "label": "Kaydetme",
-      "value": 4109
+      "value": 6054
     },
     {
       "label": "Paylaşım",
-      "value": 2452
+      "value": 4379
     },
     {
       "label": "Günlük ort. izlenme",
-      "value": 5319,
+      "value": 7665,
       "type": "number"
     }
   ],
@@ -139,50 +139,54 @@
     {
       "date": "2026-11-29",
       "value": 3811
+    },
+    {
+      "date": "2026-12-21",
+      "value": 4069
     }
   ],
   "audience": {
-    "female": 71.2,
-    "male": 28.8,
+    "female": 68.2,
+    "male": 31.8,
     "ages": [
       {
         "range": "18-24",
-        "pct": 3.4
+        "pct": 3.2
       },
       {
         "range": "25-34",
-        "pct": 30.2
+        "pct": 29.1
       },
       {
         "range": "35-44",
-        "pct": 22.1
+        "pct": 22.3
       },
       {
         "range": "45-54",
-        "pct": 23.6
+        "pct": 24.0
       },
       {
         "range": "55-64",
-        "pct": 14.7
+        "pct": 15.1
       },
       {
         "range": "65+",
-        "pct": 6.0
+        "pct": 6.1
       }
     ],
     "locationsTitle": "Ülkeler",
     "cities": [
       {
         "name": "Türkiye",
-        "pct": 91.5
+        "pct": 91.7
       },
       {
         "name": "Almanya",
-        "pct": 4.0
+        "pct": 3.8
       },
       {
         "name": "Suriye",
-        "pct": 1.0
+        "pct": 0.9
       },
       {
         "name": "İngiltere",
@@ -190,28 +194,35 @@
       },
       {
         "name": "ABD",
-        "pct": 0.2
+        "pct": 0.3
       }
     ],
-    "activeHours": "Salı, Perşembe ve Pazar · 21:00–00:00"
+    "activeHours": "Pazartesi 18:00–00:00 ve Pazar 21:00–00:00"
   },
   "topReels": [
     {
       "title": "Ankara'nın En İyi 5 Dönercisi · Mutlu Lokantası Çankaya",
-      "views": 137544,
-      "likes": 546,
-      "comments": 154,
+      "views": 153000,
+      "likes": 576,
+      "comments": 151,
       "shares": 564,
       "saves": 574,
       "follows": 146,
       "url": "https://www.instagram.com/reel/DgDL0uhS7hK/"
     },
     {
+      "title": "Ankara'nın En İyi 5 Dönercisi · Cici Piknik",
+      "url": "https://www.instagram.com/reel/DgnBSJ0SKSV/",
+      "views": 152000,
+      "likes": 748,
+      "comments": 161
+    },
+    {
       "title": "Ankara'nın En İyi 5 Dönercisi · Azim Beşiktaş Döner",
-      "views": 120214,
-      "comments": 129,
+      "views": 127000,
+      "comments": 127,
       "shares": 607,
-      "likes": 545,
+      "likes": 563,
       "saves": 727,
       "follows": 111,
       "url": "https://www.instagram.com/reel/DfxKPRny8W9/"
@@ -225,67 +236,56 @@
       "shares": 100
     },
     {
+      "title": "Ankara'nın En İyi 5 Dönercisi · Çankaya Lokantası",
+      "url": "https://www.instagram.com/reel/DgU_rFjRGrV/",
+      "views": 77400,
+      "likes": 588,
+      "comments": 171
+    },
+    {
       "title": "Unsuz Mercimek Ekmeği · Protein Deposu",
       "url": "https://www.instagram.com/reel/DX3xEIOo2e8/",
       "views": 75903,
       "likes": 519,
       "comments": 31,
       "shares": 168
-    },
-    {
-      "title": "Kırmızı Pancarlı Zeytinyağlı Enginar",
-      "url": "https://www.instagram.com/reel/DeewymmyNn3/",
-      "views": 68789,
-      "likes": 253,
-      "comments": 17,
-      "shares": 26
-    },
-    {
-      "title": "Çıtır Kabak Halkaları",
-      "url": "https://www.instagram.com/reel/DZ7y-nyOqWz/",
-      "views": 39453,
-      "likes": 267,
-      "comments": 10,
-      "shares": 82
     }
   ],
   "series": [
     {
       "title": "Ankara'nın En İyi 5 Dönercisi",
       "emoji": "🥙",
-      "description": "Ankara'nın sevilen dönercilerini tek tek geziyorum: sıra, lezzet, fiyat ve ikramlar. Şimdiye kadar Azim Beşiktaş Döner, Mutlu Lokantası ve Çankaya Lokantası; iki durak daha yolda.",
+      "description": "Ankara'nın sevilen dönercilerini tek tek gezdim: sıra, lezzet, fiyat ve ikramlar. Beş durak: Azim Beşiktaş Döner, Mutlu Lokantası, Çankaya Lokantası, Cici Piknik ve takipçi anketiyle seçilen Karagedik Lokantası.",
       "metrics": [
         {
           "label": "Video",
-          "value": 3,
+          "value": 5,
           "type": "number"
         },
         {
           "label": "İzlenme",
-          "value": 293086
+          "value": 526301
         },
         {
-          "label": "Yeni takipçi",
-          "value": 310,
-          "type": "number"
+          "label": "Ort. izlenme",
+          "value": 105260
         }
       ],
-      "badge": "Yeni seri · Mutlu Lokantası bölümü 138 B izlenme",
+      "badge": "Seri tamamlandı · 3 bölüm 125 B izlenmeyi geçti",
       "covers": [
-        {
-          "image": "assets/covers/DfxKPRny8W9.jpg",
-          "url": "https://www.instagram.com/reel/DfxKPRny8W9/"
-        },
         {
           "image": "assets/covers/DgDL0uhS7hK.jpg",
           "url": "https://www.instagram.com/reel/DgDL0uhS7hK/"
         },
         {
-          "image": "assets/covers/DgU_rFjRGrV.jpg",
-          "url": "https://www.instagram.com/reel/DgU_rFjRGrV/"
+          "image": "assets/covers/DgnBSJ0SKSV.jpg",
+          "url": "https://www.instagram.com/reel/DgnBSJ0SKSV/"
+        },
+        {
+          "image": "assets/covers/Dg5Cz4iScNT.jpg",
+          "url": "https://www.instagram.com/reel/Dg5Cz4iScNT/"
         }
-      ],
-      "upcoming": 2
+      ]
     },
     {
       "title": "Glutensiz Tarifler",
