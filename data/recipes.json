@@ -50,7 +50,7 @@
       "temp": "180°C",
       "time": "30 dk",
       "timer": 30,
-      "intro": "Un yok. 5 malzemeyle, 35 g proteinli ekmek.",
+      "intro": "Un yok. Tek kapta, 35 g proteinli ekmek.",
       "badges": [
         "Unsuz",
         "35 g protein"
@@ -58,11 +58,13 @@
       "keys": [
         "mercimek",
         "yumurta",
-        "zeytinyağı"
+        "zeytinyağı",
+        "yoğurt"
       ],
       "ingredients": [
         "120 g mercimek (geceden ya da en az 3 saat suda beklemiş)",
         "1 yumurta",
+        "1 yemek kaşığı yoğurt",
         "1 yemek kaşığı zeytinyağı",
         "1 çay kaşığı kabartma tozu",
         "1 tatlı kaşığı tuz",
@@ -101,6 +103,7 @@
         "2 su bardağı haşlanmış nohut (iyice süzülmüş)",
         "3 yumurta",
         "3 yemek kaşığı zeytinyağı",
+        "1 paket kabartma tozu",
         "1 silme çay kaşığı karbonat",
         "2 yemek kaşığı süzme yoğurt",
         "Birkaç damla limon suyu",
@@ -109,7 +112,7 @@
       ],
       "steps": [
         "Haşlanmış nohutları, yumurtaları ve zeytinyağını mutfak robotunda pürüzsüz bir püre olana kadar çekin.",
-        "Karışımı bir kaba alıp yoğurdu ve tuzu ekleyin.",
+        "Karışımı bir kaba alıp yoğurdu, tuzu ve kabartma tozunu ekleyin.",
         "Bir kaşıkta karbonatın üzerine limon sıkıp köpürtün, karışıma ekleyip spatulayla karıştırın.",
         "Yağlanmış küçük bir fırın kabına dökün, üzerine çörek otu serpin.",
         "Önceden ısıtılmış 180°C fırında üzeri altın sarısı olana kadar yaklaşık 35-40 dakika pişirin."
@@ -124,7 +127,6 @@
       "video": "https://www.instagram.com/reel/DbYfnZbORfR/",
       "gluten": "free",
       "where": "Fırın veya airfryer",
-      "until": "Üzeri kızarana kadar",
       "intro": "Dışı hafif çıtır, içi yumuşacık. Tanesi yaklaşık 3,2 g protein.",
       "badges": [
         "Unsuz",
@@ -148,8 +150,11 @@
         "Tüm malzemeleri rondodan geçirin.",
         "Hamura küçük toplar halinde şekil verip tepsiye dizin.",
         "Videodaki gibi üzerlerine yumurta sarısı sürüp susam serpebilirsiniz.",
-        "Fırında veya airfryer’da üzeri kızarana kadar pişirin."
-      ]
+        "Önceden ısıtılmış 180°C fırında yaklaşık 25-30 dakika, airfryer’da 180°C’de yaklaşık 12-15 dakika, üzeri kızarana kadar pişirin."
+      ],
+      "temp": "180°C",
+      "time": "~25-30 dk",
+      "timer": 25
     },
     {
       "id": "mayasiz-ekmek",
@@ -259,8 +264,12 @@
         "Geceden ıslattığınız kinoayı süzün.",
         "Kinoa, zeytinyağı, kabartma tozu, tuz, yulaf unu, su ve kabak çekirdeğinin bir kısmını rondodan geçirin.",
         "Harcı pişirme kağıdı serili kalıba dökün, üzerini kalan kabak çekirdekleriyle süsleyin.",
-        "Doğrudan fırına verip pişirin."
-      ]
+        "Önceden ısıtılmış 180°C fırında yaklaşık 50-60 dakika, üzeri sertleşip kürdan temiz çıkana kadar pişirin."
+      ],
+      "temp": "180°C",
+      "time": "~50-60 dk",
+      "timer": 50,
+      "tip": "Kürdan temiz çıkmıyorsa 5-10 dakika daha pişirin. Tamamen soğuyunca dilimleyin."
     },
     {
       "id": "soganli-pogaca",
@@ -355,7 +364,6 @@
       "video": "https://www.tiktok.com/@gozde.cooks/video/7708452542451043602",
       "gluten": "free",
       "where": "Ocak",
-      "until": "Helva toparlanana kadar",
       "intro": "Pirinç unlu ve tahinli, lokum kıvamında.",
       "keys": [
         "balkabağı",
@@ -373,12 +381,14 @@
         "Üzeri için bolca tahin"
       ],
       "steps": [
-        "Tereyağını eritip pirinç ununu hafifçe kokusu çıkana kadar kavurun.",
+        "Tereyağını eritip pirinç ununu hafifçe kokusu çıkana kadar, yaklaşık 5-8 dakika kavurun.",
         "Balkabağı püresini ekleyip birkaç dakika beraber kavurun.",
-        "Akçaağaç şurubu ve sütü karıştırıp yavaşça ekleyin, helva toparlanana kadar karıştırın.",
+        "Akçaağaç şurubu ve sütü karıştırıp yavaşça ekleyin, helva toparlanana kadar yaklaşık 10 dakika karıştırın.",
         "Ocağı kapatmadan hemen önce tarçını ekleyin, kapağını kapatıp dinlendirin.",
         "Bol tahinle servis edin."
-      ]
+      ],
+      "temp": "Orta-kısık ateş",
+      "time": "~20-25 dk"
     },
     {
       "id": "cikolatali-hurma-tatlisi",
@@ -386,7 +396,7 @@
       "category": "tatli",
       "image": "assets/recipes/cikolatali-hurma-tatlisi.jpg",
       "video": "https://www.instagram.com/reel/DfSQwDVyQHw/",
-      "gluten": "flourless",
+      "gluten": "free",
       "where": "Pişirme yok",
       "intro": "Şekersiz, unsuz. İçi yumuşacık, tam çikolata tadında.",
       "badges": [
@@ -398,15 +408,16 @@
         "cennet hurması"
       ],
       "ingredients": [
-        "Cennet hurması (olgun; şekeri az olsun isterseniz az olgun)",
-        "Kakao"
+        "4 cennet hurması (olgun; şekeri az olsun isterseniz az olgun)",
+        "Yaklaşık 4 yemek kaşığı kakao, üzeri için biraz daha"
       ],
       "steps": [
         "Cennet hurmalarını soyup dilimleyin, blenderdan geçirin.",
         "Kakaoyu ekleyip pürüzsüz olana kadar tekrar çekin.",
-        "Kaplara alıp dinlendirin.",
+        "Kaplara alıp buzdolabında en az 1 saat dinlendirin.",
         "Servis tabağına ters çevirin, üzerine kakao serpin."
-      ]
+      ],
+      "time": "en az 1 saat dinlenme"
     },
     {
       "id": "islak-kek",
@@ -500,7 +511,7 @@
       "category": "sebze",
       "image": "assets/recipes/brokoli-graten.jpg",
       "video": "https://www.instagram.com/reel/DfCz_z1SnKc/",
-      "gluten": "flourless",
+      "gluten": "free",
       "where": "Fırın",
       "temp": "180°C",
       "time": "20 dk",
@@ -559,8 +570,11 @@
         "Yağladığınız tencerede soğanları soteleyin, üzerine pancarı ekleyin.",
         "Enginarları çanak kısmı üste gelecek şekilde yerleştirin.",
         "Portakal ve limon suyunu ekleyip karıştırın, tuzunu ekleyin.",
-        "Sıcak suyu ekleyin, kapağını kapatıp pişmesini bekleyin."
-      ]
+        "Sıcak suyu ekleyip kapağını kapatın. Kısık ateşte yaklaşık 35-40 dakika, enginar ve pancar çatalla kolayca delinene kadar pişirin."
+      ],
+      "temp": "Kısık ateş",
+      "time": "~35-40 dk",
+      "timer": 35
     },
     {
       "id": "kabak-halkalari",
@@ -570,7 +584,6 @@
       "video": "https://www.instagram.com/reel/DZ7y-nyOqWz/",
       "gluten": "free",
       "where": "Fırın",
-      "until": "Altın sarısı ve çıtır olana kadar",
       "intro": "Kabağı sevmeyen bile bu çıtırlığa bayılır.",
       "keys": [
         "kabak",
@@ -579,10 +592,10 @@
         "yoğurt"
       ],
       "ingredients": [
-        "Kabak",
-        "Yulaf unu",
-        "Çırpılmış yumurta",
-        "Dilediğiniz baharatlar",
+        "2 orta boy kabak",
+        "Yaklaşık 1 su bardağı yulaf unu",
+        "2 yumurta (çırpılmış)",
+        "Tuz, karabiber ve dilediğiniz baharatlar",
         "Servis için yoğurt sos"
       ],
       "steps": [
@@ -590,8 +603,11 @@
         "Önce yulaf ununa bulayın; yumurta böylece tamamen yapışıyor.",
         "Çırpılmış yumurtaya daldırın.",
         "Tekrar yulaf unu ve baharat karışımına bulayıp fırın tepsisine dizin.",
-        "Altın sarısı ve çıtır olana kadar fırınlayın, yoğurt sosla servis edin."
-      ]
+        "Önceden ısıtılmış 190°C fırında yaklaşık 20-25 dakika, altın sarısı ve çıtır olana kadar pişirin; yarısında çevirin. Yoğurt sosla servis edin."
+      ],
+      "temp": "190°C",
+      "time": "~20-25 dk",
+      "timer": 20
     },
     {
       "id": "sogan-corbasi",
