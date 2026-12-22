@@ -254,6 +254,7 @@ details.group[open] > summary .chev { transform: rotate(180deg); }
 .types input { accent-color: var(--leaf); }
 .types label:has(input:checked) { background: var(--leaf-soft); border-color: var(--leaf); color: var(--leaf-ink); }
 .form-note { font-size: 13px; color: var(--muted); margin: 0; }
+.next-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .success { text-align: center; padding: 28px 12px; }
 .success h2 { font-size: 22px; margin: 8px 0; }
 .collab-intro { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-bottom: 18px; }

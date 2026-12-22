@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=6">
+  <link rel="stylesheet" href="../assets/style.css?v=7">
 </head>
 <body>
   <main class="wrap" style="max-width:680px">
@@ -93,7 +93,9 @@
       // Without a form service the browser opens the visitor's mail app with the message filled in.
       document.getElementById('via').innerHTML = site.formEndpoint
         ? `Ya da doğrudan yazın: <a href="mailto:${Site.esc(site.email)}">${Site.esc(site.email)}</a>`
-        : `“Gönder” e-posta uygulamanızı hazır mesajla açar. Doğrudan adres: <a href="mailto:${Site.esc(site.email)}">${Site.esc(site.email)}</a>`;
+        : `Mesajınız e-posta uygulamanızda hazır açılır, oradan göndermeniz gerekir. Doğrudan adres: <a href="mailto:${Site.esc(site.email)}">${Site.esc(site.email)}</a>`;
+
+      if (!site.formEndpoint) form.querySelector('button').textContent = 'E-postayı hazırla';
 
       form.addEventListener('submit', async (e) => {
         e.preventDefault();
@@ -128,15 +130,28 @@
             return;
           }
         } else {
+          // Nothing has been sent yet at this point, so say so and offer a way out when no mail app opens.
           const body = Object.entries(payload).map(([k, v]) => `${k}: ${v}`).join('\n');
-          location.href = `mailto:${site.email}?subject=${encodeURIComponent(`İş birliği: ${fd.get('brand')}`)}&body=${encodeURIComponent(body)}`;
+          const mail = `mailto:${site.email}?subject=${encodeURIComponent(`İş birliği: ${fd.get('brand')}`)}&body=${encodeURIComponent(body)}`;
+          location.href = mail;
+          let next = document.getElementById('next');
+          if (!next) { next = document.createElement('div'); next.id = 'next'; next.className = 'tip'; next.setAttribute('role', 'status'); form.append(next); }
+          next.innerHTML = `
+            <b>Mesajınız henüz gönderilmedi.</b> Açılan e-postada Gönder’e basın. Uygulama açılmadıysa mesajı kopyalayıp <b>${Site.esc(site.email)}</b> adresine yollayın.
+            <div class="next-acts"><button type="button" class="btn dark">Mesajı kopyala</button><a class="btn ghost" href="${Site.esc(mail)}">E-postayı yeniden aç</a></div>`;
+          next.querySelector('button').onclick = async (ev) => {
+            try { await navigator.clipboard.writeText(body); ev.target.textContent = 'Kopyalandı'; }
+            catch { ev.target.textContent = 'Kopyalanamadı'; }
+          };
+          next.scrollIntoView({ block: 'center' });
+          return;
         }
 
         document.getElementById('panel').innerHTML = `
           <div class="success">
             <div style="font-size:40px">🌻</div>
             <h2>Teşekkürler!</h2>
-            <p class="muted">${site.formEndpoint ? 'Mesajınız ulaştı, en kısa sürede dönüş yapacağım.' : 'E-posta uygulamanız açıldı; mesajı göndermeyi unutmayın.'}</p>
+            <p class="muted">Mesajınız ulaştı, en kısa sürede dönüş yapacağım.</p>
             <a class="btn ghost" href="../">Ana sayfaya dön</a>
           </div>`;
       });
