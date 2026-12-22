@@ -119,11 +119,11 @@
         const body = Object.entries(payload).map(([k, v]) => `${k}: ${v}`).join('\n');
         const mail = `mailto:${site.email}?subject=${encodeURIComponent(`İş birliği: ${fd.get('brand')}`)}&body=${encodeURIComponent(body)}`;
         // Nothing has reached the inbox when this shows, so say so and offer a way out.
-        const notSent = (text, linkLabel) => {
+        const notSent = (text, linkLabel, title = 'Mesajınız henüz gönderilmedi.') => {
           let next = document.getElementById('next');
           if (!next) { next = document.createElement('div'); next.id = 'next'; next.className = 'tip'; next.setAttribute('role', 'status'); form.append(next); }
           next.innerHTML = `
-            <b>Mesajınız henüz gönderilmedi.</b> ${text} <b>${Site.esc(site.email)}</b> adresine yollayın.
+            <b>${title}</b> ${text} <b>${Site.esc(site.email)}</b> adresine yollayın.
             <div class="next-acts"><button type="button" class="btn dark">Mesajı kopyala</button><a class="btn ghost" href="${Site.esc(mail)}">${linkLabel}</a></div>`;
           next.querySelector('button').onclick = async (ev) => {
             try { await navigator.clipboard.writeText(body); ev.target.textContent = 'Kopyalandı'; }
@@ -139,20 +139,26 @@
         }
 
         const btn = form.querySelector('button[type=submit]');
+        document.getElementById('next')?.remove();
         btn.disabled = true; btn.textContent = 'Gönderiliyor…';
+        // The service has been seen taking close to a minute, so reassure the visitor instead of giving up early.
+        const slow = setTimeout(() => { btn.textContent = 'Gönderiliyor, bir dakika sürebilir…'; }, 6000);
         try {
           const res = await fetch(site.formEndpoint, {
             method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-            signal: AbortSignal.timeout(20000),
+            signal: AbortSignal.timeout(90000),
             body: JSON.stringify({ ...payload, _replyto: fd.get('email'), _subject: `İş birliği: ${fd.get('brand')}`, _template: 'table', _honey: fd.get('_honey') }),
           });
           // The service answers 200 with success "false" when it did not deliver, so the status alone is not enough.
           const reply = await res.json();
           if (!res.ok || String(reply.success) !== 'true') throw new Error(reply.message || res.status);
         } catch (e2) {
+          clearTimeout(slow);
           console.warn('Form not delivered:', e2.message);
           btn.disabled = false; btn.textContent = 'Tekrar dene';
-          notSent('Şu an iletemedik. Tekrar deneyin ya da mesajı kopyalayıp', 'E-postayla gönder');
+          // After a timeout the message may still have gone through, so do not claim either way.
+          if (e2.name === 'TimeoutError') notSent('Mesajınız ulaşmış olabilir. Emin olmak için mesajı kopyalayıp', 'E-postayla gönder', 'Yanıt gecikti.');
+          else notSent('Şu an iletemedik. Tekrar deneyin ya da mesajı kopyalayıp', 'E-postayla gönder');
           return;
         }
 
