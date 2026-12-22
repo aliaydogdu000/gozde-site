@@ -173,8 +173,8 @@
                 ${r.views != null ? `<div class="reel-stats">
                   <span><b>${Site.compact(r.views)}</b> izlenme</span>
                   ${r.comments != null ? `<span><b>${Site.number(r.comments)}</b> yorum</span>` : ''}
-                  ${r.shares != null ? `<span><b>${Site.number(r.shares)}</b> paylaşım</span>` : ''}
-                  ${r.saves != null ? `<span><b>${Site.number(r.saves)}</b> kaydetme</span>` : ''}
+                  ${r.shares != null ? `<span><b>${Site.compact(r.shares)}</b> paylaşım</span>` : ''}
+                  ${r.saves != null ? `<span><b>${Site.compact(r.saves)}</b> kaydetme</span>` : ''}
                   ${r.follows != null ? `<span><b>+${Site.number(r.follows)}</b> takipçi</span>` : ''}
                 </div>` : ''}
               </div>
