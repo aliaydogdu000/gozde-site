@@ -10,12 +10,12 @@
       "type": "number"
     },
     {
-      "label": "Toplam görüntülenme · 90 gün",
+      "label": "Görüntülenme · 90 gün",
       "value": 1116043
     },
     {
-      "label": "Toplam Reels izlenme · 90 gün",
-      "value": 689877
+      "label": "Kaydetme ve paylaşım · 90 gün",
+      "value": 10433
     },
     {
       "label": "Toplam içerik",
@@ -93,8 +93,8 @@
   ],
   "last90": [
     {
-      "label": "İzlenme",
-      "value": 689877
+      "label": "Görüntülenme",
+      "value": 1116043
     },
     {
       "label": "Beğeni",
@@ -114,8 +114,8 @@
       "value": 4379
     },
     {
-      "label": "Günlük ort. izlenme",
-      "value": 7665,
+      "label": "Günlük ort. görüntülenme",
+      "value": 12400,
       "type": "number"
     }
   ],
@@ -379,6 +379,18 @@
           "views": 79000
         },
         {
+          "title": "Rafine Şekersiz Pestil",
+          "views": 71082,
+          "url": "https://www.instagram.com/reel/DcTt7T_u5Ih/",
+          "image": "assets/covers/DcTt7T_u5Ih.jpg"
+        },
+        {
+          "title": "Hindistan Cevizi Ekmeği",
+          "views": 26055,
+          "url": "https://www.instagram.com/reel/DYSOa0BOODJ/",
+          "image": "assets/covers/DYSOa0BOODJ.jpg"
+        },
+        {
           "title": "Nohut Poğaça",
           "url": "https://www.instagram.com/reel/DbYfnZbORfR/",
           "image": "assets/covers/DbYfnZbORfR.jpg",
@@ -391,6 +403,12 @@
           "views": 18000
         },
         {
+          "title": "Kabak Spagetti",
+          "views": 15053,
+          "url": "https://www.instagram.com/reel/DXuK9cICMmG/",
+          "image": "assets/covers/DXuK9cICMmG.jpg"
+        },
+        {
           "title": "Karamelize Soğanlı Poğaça",
           "url": "https://www.instagram.com/reel/Df46nrGRe1u/",
           "image": "assets/covers/Df46nrGRe1u.jpg",
@@ -398,25 +416,15 @@
         },
         {
           "title": "Kinoalı Ekmek",
-          "url": "https://www.tiktok.com/@gozde.cooks/video/7659001590392704277",
-          "image": "assets/covers/tt-7659001590392704277.jpg",
+          "url": "https://www.instagram.com/reel/DaYHuLfuFs4/",
+          "image": "assets/covers/DaYHuLfuFs4.jpg",
           "views": 8800
         },
         {
-          "title": "Rafine Şekersiz Tatlı",
-          "views": 71082
-        },
-        {
-          "title": "Hindistan Cevizi Ekmeği",
-          "views": 26055
-        },
-        {
-          "title": "Kabak Spagetti",
-          "views": 15053
-        },
-        {
           "title": "Pırasalı Ekmek",
-          "views": 8000
+          "views": 8000,
+          "url": "https://www.instagram.com/reel/DePWSB-IFM-/",
+          "image": "assets/covers/DePWSB-IFM-.jpg"
         }
       ]
     },
@@ -468,6 +476,30 @@
           "views": 39453
         },
         {
+          "title": "Yoğurtlu Fit Coco Toplar",
+          "views": 22344,
+          "url": "https://www.instagram.com/reel/DXZk9TAusLb/",
+          "image": "assets/covers/DXZk9TAusLb.jpg"
+        },
+        {
+          "title": "Keto Ekmek",
+          "views": 21860,
+          "url": "https://www.instagram.com/reel/DYm7WBZoFWV/",
+          "image": "assets/covers/DYm7WBZoFWV.jpg"
+        },
+        {
+          "title": "Fit Mug Cake",
+          "views": 21006,
+          "url": "https://www.instagram.com/reel/DW6u3jmuNdB/",
+          "image": "assets/covers/DW6u3jmuNdB.jpg"
+        },
+        {
+          "title": "İncirli Nohut Keki",
+          "views": 15000,
+          "url": "https://www.instagram.com/reel/DcqJDh8BO42/",
+          "image": "assets/covers/DcqJDh8BO42.jpg"
+        },
+        {
           "title": "100 Kişilik Aşure",
           "url": "https://www.instagram.com/reel/DaN037iojfP/",
           "image": "assets/covers/DaN037iojfP.jpg",
@@ -480,24 +512,10 @@
           "views": 13000
         },
         {
-          "title": "Yoğurtlu Fit Coco Toplar",
-          "views": 22344
-        },
-        {
-          "title": "Keto Ekmek",
-          "views": 21860
-        },
-        {
-          "title": "Fit Mug Cake",
-          "views": 21006
-        },
-        {
-          "title": "İncirli Nohut Keki",
-          "views": 15000
-        },
-        {
           "title": "Tavada Muzlu Kek",
-          "views": 12000
+          "views": 12000,
+          "url": "https://www.instagram.com/reel/DZsX3YcIMUx/",
+          "image": "assets/covers/DZsX3YcIMUx.jpg"
         }
       ]
     },
@@ -666,6 +684,16 @@
     {
       "title": "UGC içerik",
       "desc": "Markanın kendi hesabında kullanacağı video ve fotoğraflar."
+    }
+  ],
+  "viewSplit": [
+    {
+      "label": "Reels",
+      "value": 689877
+    },
+    {
+      "label": "Story ve gönderi",
+      "value": 426166
     }
   ]
 }

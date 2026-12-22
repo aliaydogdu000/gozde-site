@@ -9,13 +9,13 @@
     {
       "id": "tatli",
       "title": "Tatlılar",
-      "desc": "Brownie, helva, kek",
+      "desc": "Kek, kurabiye, puding",
       "color": "berry"
     },
     {
       "id": "sebze",
       "title": "Pratik & Sebzeli",
-      "desc": "Çorba, graten, atıştırmalık",
+      "desc": "Meze, dolma, çorba",
       "color": "leaf"
     }
   ],
@@ -36,47 +36,94 @@
     "balkabağı": "🎃",
     "yulaf": "🌾",
     "pirinç unu": "🍚",
-    "mercimek": "🍲"
+    "mercimek": "🍲",
+    "muz": "🍌",
+    "hindistan cevizi": "🥥",
+    "avokado": "🥑",
+    "patlıcan": "🍆",
+    "patates": "🥔",
+    "pırasa": "🌱",
+    "enginar": "🌿",
+    "tavuk": "🍗",
+    "badem": "🌰",
+    "yaban mersini": "🫐",
+    "havuç": "🥕"
   },
   "recipes": [
     {
-      "id": "mercimek-ekmegi",
-      "title": "Mercimek Ekmeği",
+      "id": "tahinli-ekmek",
+      "title": "Tahinli Keto Ekmek",
       "category": "hamur",
-      "image": "assets/recipes/mercimek-ekmegi.jpg",
-      "video": "https://www.instagram.com/reel/DX3xEIOo2e8/",
+      "image": "assets/recipes/tahinli-ekmek.jpg",
+      "video": "https://www.instagram.com/reel/DYm7WBZoFWV/",
       "gluten": "free",
       "where": "Fırın",
       "temp": "180°C",
-      "time": "30 dk",
-      "timer": 30,
-      "intro": "Un yok. Tek kapta, 35 g proteinli ekmek.",
+      "time": "25-30 dk",
+      "timer": 25,
+      "intro": "Un yok, dört malzeme var. Dokusu sünger gibi, proteini yüksek, karbonhidratı düşük.",
       "badges": [
         "Unsuz",
-        "35 g protein"
+        "Yüksek protein"
       ],
       "keys": [
-        "mercimek",
         "yumurta",
-        "zeytinyağı",
-        "yoğurt"
+        "tahin"
       ],
       "ingredients": [
-        "120 g mercimek (geceden ya da en az 3 saat suda beklemiş)",
-        "1 yumurta",
-        "1 yemek kaşığı yoğurt",
-        "1 yemek kaşığı zeytinyağı",
-        "1 çay kaşığı kabartma tozu",
-        "1 tatlı kaşığı tuz",
-        "İsteğe bağlı kekik veya çörek otu"
+        "4 yumurta",
+        "1 su bardağı tahin",
+        "1 paket kabartma tozu (ya da 1 tatlı kaşığı karbonat ve birkaç damla limon suyu)",
+        "Bir çimdik tuz",
+        "Üzeri için isteğe göre susam ya da çörek otu"
       ],
       "steps": [
-        "Suda bekleyip yumuşayan mercimekleri süzün.",
-        "Tüm malzemeleri pürüzsüz olana kadar blenderdan geçirin.",
-        "Küçük bir borcama veya kalıba dökün.",
-        "Önceden ısıtılmış 180°C fırında 30 dakika pişirin."
+        "Yumurtaları derin bir kapta mikserle 2-3 dakika, iyice köpürene kadar çırpın. Ekmek kabarmasını bu köpükten alır.",
+        "Tahini ekleyip pürüzsüz bir kıvam alana kadar karıştırın.",
+        "Kabartma tozunu ve tuzu ekleyin, hafifçe karıştırın.",
+        "Yağlı kâğıt serili küçük baton kalıba dökün, isterseniz susam veya çörek otu serpin.",
+        "Önceden ısıtılmış 180°C fırında 25-30 dakika, üzeri kızarana kadar pişirin."
       ],
-      "tip": "Mercimekleri iyice süzün; kıvamı kek hamuru gibi olmalı."
+      "tip": "Tel ızgarada tamamen soğuduktan sonra dilimleyin, sıcakken dağılır."
+    },
+    {
+      "id": "hindistan-cevizi-ekmegi",
+      "title": "Hindistan Cevizi Ekmeği",
+      "category": "hamur",
+      "image": "assets/recipes/hindistan-cevizi-ekmegi.jpg",
+      "video": "https://www.instagram.com/reel/DYSOa0BOODJ/",
+      "gluten": "free",
+      "where": "Fırın",
+      "temp": "180°C",
+      "time": "35 dk",
+      "timer": 35,
+      "intro": "Hindistan cevizi, yoğurt ve lorla yapılan yumuşacık ekmek. Bir dilimi yaklaşık 115 kcal, 6 g protein ve 2 g karbonhidrat.",
+      "badges": [
+        "Unsuz",
+        "115 kcal / dilim"
+      ],
+      "keys": [
+        "hindistan cevizi",
+        "yumurta",
+        "yoğurt",
+        "peynir"
+      ],
+      "ingredients": [
+        "1,5-2 su bardağı hindistan cevizi rendesi",
+        "2 yumurta",
+        "3-4 yemek kaşığı koyu yoğurt",
+        "Yarım su bardağı lor peyniri",
+        "1 paket kabartma tozu",
+        "Bir tutam tuz"
+      ],
+      "steps": [
+        "Yumurtaları tuzla birlikte köpürene kadar çırpın.",
+        "Kalan malzemeleri ekleyip spatulayla karıştırın.",
+        "Karışımı yağlanmış küçük bir kaba veya kalıba alın.",
+        "180°C fırında 35 dakika pişirin.",
+        "İlk sıcaklığı geçince kalıptan çıkarın."
+      ],
+      "tip": "Hamur kuru kaldıysa bir kaşık daha yoğurt ekleyin. Tamamen soğuyunca dilimlemek en temizi."
     },
     {
       "id": "nohut-ekmegi",
@@ -118,6 +165,44 @@
         "Önceden ısıtılmış 180°C fırında üzeri altın sarısı olana kadar yaklaşık 35-40 dakika pişirin."
       ],
       "tip": "Dilimlemek için tamamen soğumasını bekleyin; içi çok daha güzel oturur."
+    },
+    {
+      "id": "kinoali-ekmek",
+      "title": "Vegan Kinoalı Çıtır Ekmek",
+      "category": "hamur",
+      "image": "assets/recipes/kinoali-ekmek.jpg",
+      "video": "https://www.instagram.com/reel/DaYHuLfuFs4/",
+      "gluten": "free",
+      "where": "Fırın",
+      "intro": "Unsuz, mayasız ve vegan. Diliminde 10 g protein.",
+      "badges": [
+        "Vegan",
+        "Mayasız"
+      ],
+      "keys": [
+        "kinoa",
+        "yulaf",
+        "zeytinyağı"
+      ],
+      "ingredients": [
+        "2 su bardağı kırmızı kinoa (geceden ıslatılmış ve süzülmüş)",
+        "5 yemek kaşığı yulaf unu",
+        "100 g kabak çekirdeği içi (bir kısmı içine, kalanı üzerine)",
+        "3 yemek kaşığı zeytinyağı",
+        "1/2 su bardağı su",
+        "1 paket kabartma tozu",
+        "1 çay kaşığı tuz"
+      ],
+      "steps": [
+        "Geceden ıslattığınız kinoayı süzün.",
+        "Kinoa, zeytinyağı, kabartma tozu, tuz, yulaf unu, su ve kabak çekirdeğinin bir kısmını rondodan geçirin.",
+        "Harcı pişirme kağıdı serili kalıba dökün, üzerini kalan kabak çekirdekleriyle süsleyin.",
+        "Önceden ısıtılmış 180°C fırında yaklaşık 50-60 dakika, üzeri sertleşip kürdan temiz çıkana kadar pişirin."
+      ],
+      "temp": "180°C",
+      "time": "~50-60 dk",
+      "timer": 50,
+      "tip": "Kürdan temiz çıkmıyorsa 5-10 dakika daha pişirin. Tamamen soğuyunca dilimleyin."
     },
     {
       "id": "nohut-pogaca",
@@ -234,42 +319,89 @@
       "tip": "Lezzeti ve dokuyu belirleyen, zeytinyağının kalitesi."
     },
     {
-      "id": "kinoali-ekmek",
-      "title": "Vegan Kinoalı Çıtır Ekmek",
+      "id": "pirasali-ekmek",
+      "title": "Pırasalı Ekmek",
       "category": "hamur",
-      "image": "assets/recipes/kinoali-ekmek.jpg",
-      "video": "https://www.tiktok.com/@gozde.cooks/video/7659001590392704277",
+      "image": "assets/recipes/pirasali-ekmek.jpg",
+      "video": "https://www.instagram.com/reel/DePWSB-IFM-/",
       "gluten": "free",
       "where": "Fırın",
-      "intro": "Unsuz, mayasız ve vegan. Diliminde 10 g protein.",
+      "temp": "180°C",
+      "time": "45 dk",
+      "timer": 45,
+      "intro": "Sotelenmiş pırasanın hamurla buluştuğu, yoğurt istemeyen baton ekmek.",
       "badges": [
-        "Vegan",
-        "Mayasız"
+        "Yoğurtsuz"
       ],
       "keys": [
-        "kinoa",
-        "yulaf",
+        "pırasa",
+        "pirinç unu",
+        "yumurta",
         "zeytinyağı"
       ],
       "ingredients": [
-        "2 su bardağı kırmızı kinoa (geceden ıslatılmış ve süzülmüş)",
-        "5 yemek kaşığı yulaf unu",
-        "100 g kabak çekirdeği içi (bir kısmı içine, kalanı üzerine)",
-        "3 yemek kaşığı zeytinyağı",
-        "1/2 su bardağı su",
+        "2 sap pırasa",
+        "1 yemek kaşığı zeytinyağı (sotelemek için)",
+        "3 yumurta",
+        "1/2 çay bardağı zeytinyağı",
+        "1/2 çay bardağı ılık su",
+        "1 çay bardağı maden suyu",
+        "1,5 su bardağı pirinç unu",
+        "1,5 yemek kaşığı karnıyarık otu tozu",
         "1 paket kabartma tozu",
-        "1 çay kaşığı tuz"
+        "1/2 çay kaşığı karbonat ve birkaç damla limon",
+        "1 çay kaşığı tuz",
+        "İsteğe göre 100 g beyaz peynir veya lor",
+        "Üzeri için susam ve çörek otu"
       ],
       "steps": [
-        "Geceden ıslattığınız kinoayı süzün.",
-        "Kinoa, zeytinyağı, kabartma tozu, tuz, yulaf unu, su ve kabak çekirdeğinin bir kısmını rondodan geçirin.",
-        "Harcı pişirme kağıdı serili kalıba dökün, üzerini kalan kabak çekirdekleriyle süsleyin.",
-        "Önceden ısıtılmış 180°C fırında yaklaşık 50-60 dakika, üzeri sertleşip kürdan temiz çıkana kadar pişirin."
+        "Pırasaları ince doğrayıp zeytinyağı ve bir tutam tuzla soteleyin, ılımaya bırakın.",
+        "Yumurta, zeytinyağı, ılık su ve maden suyunu karıştırın.",
+        "Pirinç ununu, karnıyarık otu tozunu ve tuzu ekleyin.",
+        "Kabartma tozunu ekleyin, karbonatın üzerine limon damlatıp karıştırın.",
+        "Pırasaları, kullanıyorsanız peyniri de katıp hamuru toparlayın.",
+        "Yağlı kâğıt serili baton kalıba alın, üzerine susam ve çörek otu serpin.",
+        "180°C fırında 45 dakika pişirin."
       ],
-      "temp": "180°C",
-      "time": "~50-60 dk",
-      "timer": 50,
-      "tip": "Kürdan temiz çıkmıyorsa 5-10 dakika daha pişirin. Tamamen soğuyunca dilimleyin."
+      "tip": "Hamur sıvı görünürse birkaç dakika bekletin, karnıyarık otu suyu çekip kıvamı toplar."
+    },
+    {
+      "id": "balkabakli-ekmek",
+      "title": "Balkabaklı Ekmek",
+      "category": "hamur",
+      "image": "assets/recipes/balkabakli-ekmek.jpg",
+      "video": "https://www.instagram.com/reel/DepD-J9y7D-/",
+      "gluten": "free",
+      "where": "Fırın",
+      "temp": "~230°C",
+      "time": "~45-50 dk",
+      "timer": 45,
+      "intro": "Soğuk fermantasyonla mayalanan, gözenekli ve çıtır kabuklu köy tipi glutensiz ekmek.",
+      "badges": [
+        "Soğuk fermantasyon"
+      ],
+      "keys": [
+        "balkabağı"
+      ],
+      "ingredients": [
+        "550 g glutensiz un karışımı",
+        "50 g karnıyarık otu tozu",
+        "300 g balkabağı püresi",
+        "350-400 g su",
+        "10 g instant maya",
+        "15 g tuz",
+        "Üzeri için kabak çekirdeği"
+      ],
+      "steps": [
+        "Kuru malzemeleri eleyip harmanlayın.",
+        "Balkabağı püresini suyla karıştırın, kuru malzemelere ekleyip yoğurun.",
+        "Hamurun üzerini örtüp oda sıcaklığında 45 dakika bekletin.",
+        "Buzdolabında 8-10 saat soğuk fermantasyona bırakın.",
+        "Yağlı kâğıt üzerinde yuvarlak şekil verin, kabak çekirdekleriyle çiçek süsleyip ortasına derin bir çizik atın.",
+        "Borcama alın, kâğıdın kenarına birkaç buz koyup buharla pişirin: yaklaşık 230°C, 45-50 dakika.",
+        "Tamamen soğuyunca dilimleyin."
+      ],
+      "tip": "Dibine vurduğunuzda tok ve boş bir ses geliyorsa ekmek pişmiştir. Derece ve süre yaklaşıktır, fırınınıza göre ayarlayın."
     },
     {
       "id": "soganli-pogaca",
@@ -317,107 +449,43 @@
       ]
     },
     {
-      "id": "tatli-patatesli-brownie",
-      "title": "Tatlı Patatesli Brownie",
-      "category": "tatli",
-      "image": "assets/recipes/tatli-patatesli-brownie.jpg",
-      "video": "https://www.instagram.com/reel/Da0cfmIu_PJ/",
+      "id": "mercimek-ekmegi",
+      "title": "Mercimek Ekmeği",
+      "category": "hamur",
+      "image": "assets/recipes/mercimek-ekmegi.jpg",
+      "video": "https://www.instagram.com/reel/DX3xEIOo2e8/",
       "gluten": "free",
       "where": "Fırın",
       "temp": "180°C",
-      "time": "18-20 dk",
-      "timer": 18,
-      "intro": "İçi ıslak, %100 unsuz ve rafine şekersiz.",
+      "time": "30 dk",
+      "timer": 30,
+      "intro": "Un yok. Tek kapta, 35 g proteinli ekmek.",
       "badges": [
         "Unsuz",
-        "Rafine şekersiz"
+        "35 g protein"
       ],
       "keys": [
-        "kakao",
-        "tahin",
+        "mercimek",
         "yumurta",
-        "tatlı patates"
+        "zeytinyağı",
+        "yoğurt"
       ],
       "ingredients": [
-        "1 su bardağı fırınlanmış tatlı patates püresi",
-        "1/2 su bardağı tahin",
-        "1/2 su bardağı akçaağaç şurubu veya bal",
-        "1/2 su bardağı kakao",
-        "1 yumurta (oda sıcaklığında)",
+        "120 g mercimek (geceden ya da en az 3 saat suda beklemiş)",
+        "1 yumurta",
+        "1 yemek kaşığı yoğurt",
+        "1 yemek kaşığı zeytinyağı",
         "1 çay kaşığı kabartma tozu",
-        "Cömert bir çimdik tuz",
-        "Dilediğiniz kadar bitter çikolata parçası"
+        "1 tatlı kaşığı tuz",
+        "İsteğe bağlı kekik veya çörek otu"
       ],
       "steps": [
-        "Fırınlanmış tatlı patatesi pürüzsüz olana kadar ezin.",
-        "Patates, tahin, şurup ve yumurtayı pürüzsüzleşene kadar karıştırın.",
-        "Kakao, kabartma tozu ve tuzu eleyerek ekleyin, spatulayla karıştırın. Çikolataları ekleyin.",
-        "Önceden ısıtılmış 180°C fırında 18-20 dakika pişirin."
+        "Suda bekleyip yumuşayan mercimekleri süzün.",
+        "Tüm malzemeleri pürüzsüz olana kadar blenderdan geçirin.",
+        "Küçük bir borcama veya kalıba dökün.",
+        "Önceden ısıtılmış 180°C fırında 30 dakika pişirin."
       ],
-      "tip": "Oda sıcaklığına gelince en az 1 saat buzdolabında dinlendirin; yoğun fudge kıvamını orada alıyor."
-    },
-    {
-      "id": "balkabagi-helvasi",
-      "title": "Balkabağı Helvası",
-      "category": "tatli",
-      "image": "assets/recipes/balkabagi-helvasi.jpg",
-      "video": "https://www.tiktok.com/@gozde.cooks/video/7708452542451043602",
-      "gluten": "free",
-      "where": "Ocak",
-      "intro": "Pirinç unlu ve tahinli, lokum kıvamında.",
-      "keys": [
-        "balkabağı",
-        "tahin",
-        "pirinç unu",
-        "süt"
-      ],
-      "ingredients": [
-        "600 g balkabağı püresi (haşlanıp süzülmüş, blenderdan geçirilmiş)",
-        "150 g pirinç unu",
-        "60 g tereyağı",
-        "180 g akçaağaç şurubu",
-        "200 ml süt veya su",
-        "1,5 tatlı kaşığı tarçın",
-        "Üzeri için bolca tahin"
-      ],
-      "steps": [
-        "Tereyağını eritip pirinç ununu hafifçe kokusu çıkana kadar, yaklaşık 5-8 dakika kavurun.",
-        "Balkabağı püresini ekleyip birkaç dakika beraber kavurun.",
-        "Akçaağaç şurubu ve sütü karıştırıp yavaşça ekleyin, helva toparlanana kadar yaklaşık 10 dakika karıştırın.",
-        "Ocağı kapatmadan hemen önce tarçını ekleyin, kapağını kapatıp dinlendirin.",
-        "Bol tahinle servis edin."
-      ],
-      "temp": "Orta-kısık ateş",
-      "time": "~20-25 dk"
-    },
-    {
-      "id": "cikolatali-hurma-tatlisi",
-      "title": "2 Malzemeli Çikolatalı Tatlı",
-      "category": "tatli",
-      "image": "assets/recipes/cikolatali-hurma-tatlisi.jpg",
-      "video": "https://www.instagram.com/reel/DfSQwDVyQHw/",
-      "gluten": "free",
-      "where": "Pişirme yok",
-      "intro": "Şekersiz, unsuz. İçi yumuşacık, tam çikolata tadında.",
-      "badges": [
-        "Unsuz",
-        "Şekersiz"
-      ],
-      "keys": [
-        "kakao",
-        "cennet hurması"
-      ],
-      "ingredients": [
-        "4 cennet hurması (olgun; şekeri az olsun isterseniz az olgun)",
-        "Yaklaşık 4 yemek kaşığı kakao, üzeri için biraz daha"
-      ],
-      "steps": [
-        "Cennet hurmalarını soyup dilimleyin, blenderdan geçirin.",
-        "Kakaoyu ekleyip pürüzsüz olana kadar tekrar çekin.",
-        "Kaplara alıp buzdolabında en az 1 saat dinlendirin.",
-        "Servis tabağına ters çevirin, üzerine kakao serpin."
-      ],
-      "time": "en az 1 saat dinlenme"
+      "tip": "Mercimekleri iyice süzün; kıvamı kek hamuru gibi olmalı."
     },
     {
       "id": "islak-kek",
@@ -463,6 +531,272 @@
       "timer": 30
     },
     {
+      "id": "cikolatali-hurma-tatlisi",
+      "title": "2 Malzemeli Çikolatalı Tatlı",
+      "category": "tatli",
+      "image": "assets/recipes/cikolatali-hurma-tatlisi.jpg",
+      "video": "https://www.instagram.com/reel/DfSQwDVyQHw/",
+      "gluten": "free",
+      "where": "Pişirme yok",
+      "intro": "Şekersiz, unsuz. İçi yumuşacık, tam çikolata tadında.",
+      "badges": [
+        "Unsuz",
+        "Şekersiz"
+      ],
+      "keys": [
+        "kakao",
+        "cennet hurması"
+      ],
+      "ingredients": [
+        "4 cennet hurması (olgun; şekeri az olsun isterseniz az olgun)",
+        "Yaklaşık 4 yemek kaşığı kakao, üzeri için biraz daha"
+      ],
+      "steps": [
+        "Cennet hurmalarını soyup dilimleyin, blenderdan geçirin.",
+        "Kakaoyu ekleyip pürüzsüz olana kadar tekrar çekin.",
+        "Kaplara alıp buzdolabında en az 1 saat dinlendirin.",
+        "Servis tabağına ters çevirin, üzerine kakao serpin."
+      ],
+      "time": "en az 1 saat dinlenme"
+    },
+    {
+      "id": "balkabagi-helvasi",
+      "title": "Balkabağı Helvası",
+      "category": "tatli",
+      "image": "assets/recipes/balkabagi-helvasi.jpg",
+      "video": "https://www.instagram.com/reel/De4g1AmSTYx/",
+      "gluten": "free",
+      "where": "Ocak",
+      "intro": "Pirinç unlu ve tahinli, lokum kıvamında.",
+      "keys": [
+        "balkabağı",
+        "tahin",
+        "pirinç unu",
+        "süt"
+      ],
+      "ingredients": [
+        "600 g balkabağı püresi (haşlanıp süzülmüş, blenderdan geçirilmiş)",
+        "150 g pirinç unu",
+        "60 g tereyağı",
+        "180 g akçaağaç şurubu",
+        "200 ml süt veya su",
+        "1,5 tatlı kaşığı tarçın",
+        "Üzeri için bolca tahin"
+      ],
+      "steps": [
+        "Tereyağını eritip pirinç ununu hafifçe kokusu çıkana kadar, yaklaşık 5-8 dakika kavurun.",
+        "Balkabağı püresini ekleyip birkaç dakika beraber kavurun.",
+        "Akçaağaç şurubu ve sütü karıştırıp yavaşça ekleyin, helva toparlanana kadar yaklaşık 10 dakika karıştırın.",
+        "Ocağı kapatmadan hemen önce tarçını ekleyin, kapağını kapatıp dinlendirin.",
+        "Bol tahinle servis edin."
+      ],
+      "temp": "Orta-kısık ateş",
+      "time": "~20-25 dk"
+    },
+    {
+      "id": "badem-posali-kurabiye",
+      "title": "Badem Posalı Kurabiye",
+      "category": "tatli",
+      "image": "assets/recipes/badem-posali-kurabiye.jpg",
+      "video": "https://www.instagram.com/reel/DdwaiqLyZ0u/",
+      "gluten": "free",
+      "where": "Fırın",
+      "temp": "170°C",
+      "time": "10-15 dk",
+      "timer": 12,
+      "intro": "Badem sütünden kalan posayı değerlendiren, muzla tatlanan kakaolu minik kurabiyeler.",
+      "badges": [
+        "Unsuz",
+        "Rafine şekersiz",
+        "Sıfır atık"
+      ],
+      "keys": [
+        "muz",
+        "badem",
+        "yumurta",
+        "kakao"
+      ],
+      "ingredients": [
+        "1 olgun muz",
+        "1 yumurta",
+        "Yaklaşık 1 su bardağı badem posası",
+        "Yaklaşık 2 yemek kaşığı eritilmiş hindistan cevizi yağı",
+        "Yaklaşık 2 yemek kaşığı kakao",
+        "Yaklaşık 1 çay kaşığı kabartma tozu",
+        "Üzeri için bütün badem"
+      ],
+      "steps": [
+        "Muzu çatalla ezin, yumurtayı ve hindistan cevizi yağını ekleyip karıştırın.",
+        "Kabartma tozunu, kakaoyu ve badem posasını ekleyin.",
+        "Hamurdan minik parçalar alıp yuvarlayın, hafifçe bastırın.",
+        "Yağlı kâğıt serili tepsiye dizin, her birinin üzerine bir badem koyun.",
+        "170°C fırında 10-15 dakika pişirin."
+      ],
+      "tip": "Posanın nemi her seferinde değişir. Hamur ele yapışıyorsa biraz daha posa ekleyin."
+    },
+    {
+      "id": "havuclu-seftalili-kek",
+      "title": "Havuçlu Şeftalili Kek",
+      "category": "tatli",
+      "image": "assets/recipes/havuclu-seftalili-kek.jpg",
+      "video": "https://www.instagram.com/reel/DdEpCAjuMmP/",
+      "gluten": "free",
+      "where": "Fırın",
+      "temp": "~175°C",
+      "time": "~40-45 dk",
+      "timer": 40,
+      "intro": "Üzüm pekmeziyle tatlanan, yulaf unlu ve sütsüz kek. Şeftali içini nemli tutuyor.",
+      "badges": [
+        "Şekersiz",
+        "Sütsüz"
+      ],
+      "keys": [
+        "havuç",
+        "şeftali",
+        "yulaf",
+        "yumurta",
+        "zeytinyağı"
+      ],
+      "ingredients": [
+        "4 yumurta",
+        "1 su bardağı üzüm pekmezi",
+        "1 çay bardağı zeytinyağı",
+        "2,5 su bardağı yulaf unu",
+        "2 havuç, rendelenmiş",
+        "1 şeftali, küp doğranmış",
+        "1 paket kabartma tozu",
+        "1 çay kaşığı karbonat",
+        "1 tatlı kaşığı tarçın"
+      ],
+      "steps": [
+        "Yumurtaları köpürene kadar çırpın.",
+        "Zeytinyağını ve pekmezi ekleyip karıştırın.",
+        "Kabartma tozu, karbonat, tarçın ve yulaf ununu ekleyin.",
+        "Havuç ve şeftaliyi spatulayla katın.",
+        "Yağlanmış kek kalıbına dökün, yaklaşık 175°C fırında 40-45 dakika pişirin."
+      ],
+      "tip": "Ortasına batırdığınız kürdan temiz çıkıyorsa pişmiştir. Derece ve süre yaklaşıktır."
+    },
+    {
+      "id": "incirli-tulumlu-baget",
+      "title": "İncirli Tulumlu Baget",
+      "category": "tatli",
+      "image": "assets/recipes/incirli-tulumlu-baget.jpg",
+      "video": "https://www.instagram.com/reel/DdHN2KPuAKc/",
+      "gluten": "contains",
+      "where": "Tava + fırın",
+      "time": "~15 dk",
+      "intro": "Kızarmış ekşi mayalı ekmek, erimiş Erzincan tulumu ve taze incir. Tatlı ile tuzlunun tam ortası.",
+      "badges": [
+        "Atıştırmalık"
+      ],
+      "keys": [
+        "incir",
+        "peynir",
+        "zeytinyağı"
+      ],
+      "ingredients": [
+        "Fesleğenli ekşi mayalı baget",
+        "Zeytinyağı",
+        "Erzincan tulum peyniri",
+        "Taze incir",
+        "Kuru fesleğen"
+      ],
+      "steps": [
+        "Bageti kalın dilimleyip zeytinyağında, tavada iki yüzünü kızartın.",
+        "Tulum peynirini küçük bir kapta fırına verip eritin.",
+        "Erimiş peyniri ekmeklerin üzerine sürün.",
+        "İncir dilimlerini dizin, kuru fesleğen serpip hemen servis edin."
+      ],
+      "tip": "Glutensiz yapmak için glutensiz ekmek dilimleri kullanın."
+    },
+    {
+      "id": "incirli-nohut-keki",
+      "title": "İncirli Nohut Keki",
+      "category": "tatli",
+      "image": "assets/recipes/incirli-nohut-keki.jpg",
+      "video": "https://www.instagram.com/reel/DcqJDh8BO42/",
+      "gluten": "free",
+      "where": "Fırın",
+      "temp": "175°C",
+      "time": "30-35 dk",
+      "timer": 30,
+      "intro": "Unu haşlanmış nohut, süsü taze incir. Ters çevrilince ortaya çıkan ıslak, kakaolu kek.",
+      "badges": [
+        "Unsuz",
+        "Şekersiz"
+      ],
+      "keys": [
+        "nohut",
+        "incir",
+        "yumurta",
+        "kakao",
+        "süt"
+      ],
+      "ingredients": [
+        "350 g haşlanmış nohut",
+        "2 yumurta",
+        "2 yemek kaşığı kakao",
+        "2 yemek kaşığı pirinç unu",
+        "1,5 yemek kaşığı stevia (ya da 3 yemek kaşığı hurma ezmesi veya bal)",
+        "1 paket kabartma tozu",
+        "Yaklaşık 1,5 su bardağı süt",
+        "1 paket vanilin",
+        "4-5 taze incir",
+        "Üzeri için badem",
+        "Sos için ılık süt, kakao ve tatlandırıcı"
+      ],
+      "steps": [
+        "İncir ve badem dışındaki kek malzemelerini pürüzsüz olana kadar blenderdan geçirin.",
+        "İncirleri dilimleyip yağlanmış kalıbın tabanına dizin.",
+        "Harcı üzerine dökün.",
+        "175°C fırında 30-35 dakika pişirin.",
+        "Ilınınca ters çevirin. Ilık süt, kakao ve tatlandırıcıyı karıştırıp üzerine gezdirin.",
+        "Bademle süsleyip buzdolabında dinlendirin."
+      ],
+      "tip": "Bir gece dolapta bekleyince sosu çeker, dokusu daha da ıslanır."
+    },
+    {
+      "id": "tatli-patatesli-brownie",
+      "title": "Tatlı Patatesli Brownie",
+      "category": "tatli",
+      "image": "assets/recipes/tatli-patatesli-brownie.jpg",
+      "video": "https://www.instagram.com/reel/Da0cfmIu_PJ/",
+      "gluten": "free",
+      "where": "Fırın",
+      "temp": "180°C",
+      "time": "18-20 dk",
+      "timer": 18,
+      "intro": "İçi ıslak, %100 unsuz ve rafine şekersiz.",
+      "badges": [
+        "Unsuz",
+        "Rafine şekersiz"
+      ],
+      "keys": [
+        "kakao",
+        "tahin",
+        "yumurta",
+        "tatlı patates"
+      ],
+      "ingredients": [
+        "1 su bardağı fırınlanmış tatlı patates püresi",
+        "1/2 su bardağı tahin",
+        "1/2 su bardağı akçaağaç şurubu veya bal",
+        "1/2 su bardağı kakao",
+        "1 yumurta (oda sıcaklığında)",
+        "1 çay kaşığı kabartma tozu",
+        "Cömert bir çimdik tuz",
+        "Dilediğiniz kadar bitter çikolata parçası"
+      ],
+      "steps": [
+        "Fırınlanmış tatlı patatesi pürüzsüz olana kadar ezin.",
+        "Patates, tahin, şurup ve yumurtayı pürüzsüzleşene kadar karıştırın.",
+        "Kakao, kabartma tozu ve tuzu eleyerek ekleyin, spatulayla karıştırın. Çikolataları ekleyin.",
+        "Önceden ısıtılmış 180°C fırında 18-20 dakika pişirin."
+      ],
+      "tip": "Oda sıcaklığına gelince en az 1 saat buzdolabında dinlendirin; yoğun fudge kıvamını orada alıyor."
+    },
+    {
       "id": "asure",
       "title": "100 Kişilik Aşure",
       "category": "tatli",
@@ -506,40 +840,503 @@
       "tip": "Şekeri en sona bırakmak, malzemelerin tane tane kalmasını sağlıyor."
     },
     {
-      "id": "brokoli-graten",
-      "title": "Brokolili Graten",
+      "id": "tavada-muzlu-kek",
+      "title": "Tavada Muzlu Kek",
+      "category": "tatli",
+      "image": "assets/recipes/tavada-muzlu-kek.jpg",
+      "video": "https://www.instagram.com/reel/DZsX3YcIMUx/",
+      "gluten": "contains",
+      "where": "Ocak",
+      "time": "~20-25 dk",
+      "timer": 20,
+      "intro": "Fırını hiç açmadan, tavada pişen kakaolu muzlu kek.",
+      "badges": [
+        "Fırınsız"
+      ],
+      "keys": [
+        "muz",
+        "yumurta",
+        "kakao",
+        "yoğurt"
+      ],
+      "ingredients": [
+        "2 olgun muz",
+        "2 yumurta",
+        "2 yemek kaşığı çikolata ya da kakaolu fındık kreması",
+        "1 çay bardağı sıvı yağ",
+        "1 paket quark veya süzme yoğurt (ya da 1 su bardağı süt)",
+        "Yaklaşık 1,5 su bardağı un",
+        "2 yemek kaşığı kakao",
+        "İsteğe göre vanilya ve kabartma tozu",
+        "Üzeri için kahve ve beyaz çikolata pulları"
+      ],
+      "steps": [
+        "Muzları ezin, yumurta, fındık kreması, yağ ve yoğurdu ekleyip karıştırın.",
+        "Un ve kakaoyu ekleyip akışkan bir hamur elde edin.",
+        "Hafifçe yağlanmış tavaya dökün, kapağını kapatıp en kısık ateşte yaklaşık 20-25 dakika pişirin.",
+        "Üzerini biraz suyla açılmış kahveyle ıslatın, beyaz çikolata pullarıyla süsleyin."
+      ],
+      "tip": "Altı tutmasın diye kalın tabanlı tava kullanın. Süre yaklaşıktır, kürdanla kontrol edin."
+    },
+    {
+      "id": "visneli-dondurma",
+      "title": "Vişneli Protein Dondurma",
+      "category": "tatli",
+      "image": "assets/recipes/visneli-dondurma.jpg",
+      "video": "https://www.instagram.com/reel/DXrmfhFOEVC/",
+      "gluten": "free",
+      "where": "Dondurucu",
+      "time": "~3-4 saat",
+      "intro": "Üç malzemeli, pembe ve ferah. Tamamı yaklaşık 150 kcal ve 16 g protein.",
+      "badges": [
+        "Rafine şekersiz",
+        "16 g protein"
+      ],
+      "keys": [
+        "vişne"
+      ],
+      "ingredients": [
+        "1 su bardağı dondurulmuş vişne",
+        "18 g toz jelatin",
+        "Yarım limonun suyu"
+      ],
+      "steps": [
+        "Vişneleri limon suyuyla blenderdan geçirin.",
+        "Jelatini suda açıp eritin.",
+        "İkisini birlikte kabarana kadar çırpın.",
+        "Bir kaba alıp donana kadar, yaklaşık 3-4 saat dondurucuda bekletin."
+      ],
+      "tip": "Servisten 5 dakika önce çıkarırsanız kolay kesilir."
+    },
+    {
+      "id": "chia-puding",
+      "title": "Yaban Mersinli Chia Puding",
+      "category": "tatli",
+      "image": "assets/recipes/chia-puding.jpg",
+      "video": "https://www.instagram.com/reel/DXWCUNhO4B2/",
+      "gluten": "free",
+      "where": "Buzdolabı",
+      "time": "1 saat",
+      "intro": "Akşamdan hazırla, sabah kaşıkla. İki malzeme ve bolca meyve.",
+      "badges": [
+        "Pişirmesiz",
+        "Laktozsuz"
+      ],
+      "keys": [
+        "chia",
+        "süt",
+        "yaban mersini"
+      ],
+      "ingredients": [
+        "5 yemek kaşığı chia tohumu",
+        "1 su bardağı laktozsuz süt",
+        "Yaban mersini ya da sevdiğiniz bir meyve"
+      ],
+      "steps": [
+        "Chia tohumlarını sütle karıştırın.",
+        "10 dakika sonra bir kez daha karıştırın ki topaklanmasın.",
+        "Buzdolabında en az 1 saat, mümkünse bir gece bekletin.",
+        "Bardağa meyveyle kat kat dizip servis edin."
+      ]
+    },
+    {
+      "id": "fit-coco-toplar",
+      "title": "Yoğurtlu Fit Coco Toplar",
+      "category": "tatli",
+      "image": "assets/recipes/fit-coco-toplar.jpg",
+      "video": "https://www.instagram.com/reel/DXZk9TAusLb/",
+      "gluten": "free",
+      "where": "Buzdolabı",
+      "time": "5 dk hazırlık",
+      "intro": "İçinde meyve saklayan, tanesi 80 kalorilik hindistan cevizi topları. Tariften 8 top çıkıyor.",
+      "badges": [
+        "Pişirmesiz",
+        "80 kcal / adet"
+      ],
+      "keys": [
+        "hindistan cevizi",
+        "yoğurt",
+        "kakao"
+      ],
+      "ingredients": [
+        "4 yemek kaşığı süzme yoğurt",
+        "1 su bardağı hindistan cevizi rendesi",
+        "2 çay kaşığı stevia",
+        "İçine küçük meyve parçaları",
+        "Dışına 1 yemek kaşığı kakao"
+      ],
+      "steps": [
+        "Yoğurt, hindistan cevizi ve steviayı karıştırın.",
+        "Karışımdan parça alıp avucunuzda açın, içine meyve koyup kapatın ve yuvarlayın.",
+        "Üzerlerine kakao eleyin.",
+        "Buzdolabında biraz dinlendirip servis edin."
+      ],
+      "tip": "Karışım elinize yapışıyorsa biraz daha hindistan cevizi ekleyin."
+    },
+    {
+      "id": "protein-mug-cake",
+      "title": "Fit Mug Cake",
+      "category": "tatli",
+      "image": "assets/recipes/protein-mug-cake.jpg",
+      "video": "https://www.instagram.com/reel/DW6u3jmuNdB/",
+      "gluten": "free",
+      "where": "Mikrodalga",
+      "time": "~2 dk",
+      "timer": 2,
+      "intro": "35 g proteinli, yaban mersinli tek kişilik kek. Hazırlaması 2 dakika.",
+      "badges": [
+        "35 g protein",
+        "Tek kişilik"
+      ],
+      "keys": [
+        "yumurta",
+        "yaban mersini",
+        "süt"
+      ],
+      "ingredients": [
+        "1 yumurta",
+        "1 ölçek whey protein",
+        "1 yemek kaşığı fıstık ezmesi",
+        "4 yemek kaşığı laktozsuz süt",
+        "Bir avuç yaban mersini",
+        "1 çay kaşığı kabartma tozu",
+        "Üzeri için yaban mersini ve fıstık ezmesi"
+      ],
+      "steps": [
+        "Tüm malzemeleri mikrodalgaya uygun küçük bir kapta karıştırın.",
+        "Mikrodalgada yaklaşık 2 dakika pişirin. Ortası hâlâ sıvıysa 20 saniyelik aralarla devam edin.",
+        "Üzerine yaban mersini koyup fıstık ezmesi gezdirin."
+      ],
+      "tip": "Fazla pişerse kuruyup lastik gibi olur, ortası hafif nemliyken çıkarın. Whey paketinde glutensiz ibaresi arayın."
+    },
+    {
+      "id": "avokado-wrap",
+      "title": "Avokado Wrap",
       "category": "sebze",
-      "image": "assets/recipes/brokoli-graten.jpg",
-      "video": "https://www.instagram.com/reel/DfCz_z1SnKc/",
+      "image": "assets/recipes/avokado-wrap.jpg",
+      "video": "https://www.instagram.com/reel/DXCDoTciO2P/",
       "gluten": "free",
       "where": "Fırın",
       "temp": "180°C",
-      "time": "20 dk",
-      "timer": 20,
-      "intro": "Brokoli, yumurta ve peynir tek tepside.",
+      "time": "12-15 dk",
+      "timer": 12,
+      "intro": "Hamuru avokado, yumurta ve yulaftan. İçini istediğin gibi doldur.",
       "badges": [
         "Unsuz"
       ],
       "keys": [
-        "brokoli",
+        "avokado",
         "yumurta",
+        "yulaf",
+        "domates"
+      ],
+      "ingredients": [
+        "1 avokado",
+        "2 yumurta",
+        "86 g yulaf",
+        "Tuz",
+        "Çörek otu",
+        "İçine yeşillik ve çeri domates"
+      ],
+      "steps": [
+        "Avokado, yumurta, yulaf ve tuzu blenderdan geçirin.",
+        "Yağlı kâğıt serili tepsiye ince ve eşit yayın, çörek otu serpin.",
+        "180°C fırında 12-15 dakika pişirin.",
+        "İç malzemeleri yerleştirip katlayın."
+      ],
+      "tip": "Ne kadar ince yayarsanız o kadar rahat katlanır."
+    },
+    {
+      "id": "enginar-salatasi",
+      "title": "Karamelize Soğanlı Enginar Salatası",
+      "category": "sebze",
+      "image": "assets/recipes/enginar-salatasi.jpg",
+      "video": "https://www.instagram.com/reel/DZaUpbpO4S_/",
+      "gluten": "free",
+      "where": "Ocak",
+      "time": "~30 dk",
+      "intro": "Yumuşacık enginar, tatlanmış soğan ve hardallı nar ekşili sos.",
+      "badges": [
+        "Vegan"
+      ],
+      "keys": [
+        "enginar",
+        "soğan",
+        "zeytinyağı"
+      ],
+      "ingredients": [
+        "5 enginar çanağı",
+        "1 kuru soğan, jülyen doğranmış",
+        "4 diş sarımsak",
+        "Yarım demet maydanoz",
+        "Zeytinyağı",
+        "Sos: 1 limonun suyu, 1 yemek kaşığı nar ekşisi, 1 tatlı kaşığı hardal, fesleğen, zeytinyağı"
+      ],
+      "steps": [
+        "Soğan ve sarımsağı zeytinyağında soteleyin.",
+        "Enginarları üzerine koyup yumuşayana kadar pişirin.",
+        "Enginarları alın, tavada kalan soğanı karamelize olana kadar pişirmeye devam edin.",
+        "Enginarları uzun dilimleyin, soğan ve kıyılmış maydanozla karıştırın.",
+        "Sos malzemelerini kapaklı bir kavanozda çalkalayıp salatanın üzerine gezdirin."
+      ],
+      "tip": "Sosu servisten hemen önce ekleyin, maydanoz diri kalsın."
+    },
+    {
+      "id": "firin-domatesli-yogurt",
+      "title": "Fırın Domatesli Yoğurt Mezesi",
+      "category": "sebze",
+      "image": "assets/recipes/firin-domatesli-yogurt.jpg",
+      "video": "https://www.instagram.com/reel/DZK4kCrodkZ/",
+      "gluten": "free",
+      "where": "Fırın",
+      "temp": "~200°C",
+      "time": "~25-30 dk",
+      "timer": 25,
+      "intro": "Soğuk süzme yoğurdun üzerinde, sarımsakla fırınlanmış sıcak çeri domatesler.",
+      "badges": [
+        "Meze"
+      ],
+      "keys": [
+        "domates",
+        "yoğurt",
+        "zeytinyağı"
+      ],
+      "ingredients": [
+        "Çeri domates",
+        "Birkaç diş sarımsak",
+        "Zeytinyağı",
+        "Kekik, tuz ve karabiber",
+        "Süzme yoğurt"
+      ],
+      "steps": [
+        "Domates ve bütün sarımsakları fırın kabına alın, baharatları ve bol zeytinyağını ekleyin.",
+        "Yaklaşık 200°C fırında 25-30 dakika, domatesler patlayıp suyunu salana kadar pişirin.",
+        "Süzme yoğurdu servis tabağına yayın.",
+        "Domatesleri yağıyla birlikte yoğurdun üzerine dökün, ekmekle servis edin."
+      ],
+      "tip": "Fırın kabında kalan yağı dökmeyin, mezenin en lezzetli yeri orası. Derece ve süre yaklaşıktır."
+    },
+    {
+      "id": "kabak-spagetti",
+      "title": "Kabak Spagetti",
+      "category": "sebze",
+      "image": "assets/recipes/kabak-spagetti.jpg",
+      "video": "https://www.instagram.com/reel/DXuK9cICMmG/",
+      "gluten": "free",
+      "where": "Ocak",
+      "time": "5 dk",
+      "timer": 5,
+      "intro": "Makarna yerine kabak. Doğraması ayrı, pişmesi 5 dakika.",
+      "badges": [
+        "Vegan"
+      ],
+      "keys": [
+        "kabak",
+        "zeytinyağı"
+      ],
+      "ingredients": [
+        "3 orta boy kabak",
+        "3 diş sarımsak",
+        "1 yemek kaşığı zeytinyağı",
+        "Tuz",
+        "Taze fesleğen"
+      ],
+      "steps": [
+        "Kabakların uçlarını kesip soyun, ince şeritlere ve ardından jülyen doğrayın.",
+        "Zeytinyağı ve sarımsağı tavada ısıtın, kabakları ekleyin.",
+        "Yüksek ateşte yaklaşık 5 dakika soteleyin, tuzunu son anda atın.",
+        "Tabağa alıp fesleğen serpin."
+      ],
+      "tip": "Kabakları fazla öldürmeyin, diri kalınca spagetti hissi verir."
+    },
+    {
+      "id": "kabak-halkalari",
+      "title": "Çıtır Kabak Halkaları",
+      "category": "sebze",
+      "image": "assets/recipes/kabak-halkalari.jpg",
+      "video": "https://www.instagram.com/reel/DZ7y-nyOqWz/",
+      "gluten": "free",
+      "where": "Fırın",
+      "intro": "Kabağı sevmeyen bile bu çıtırlığa bayılır.",
+      "keys": [
+        "kabak",
+        "yulaf",
+        "yumurta",
+        "yoğurt"
+      ],
+      "ingredients": [
+        "2 orta boy kabak",
+        "Yaklaşık 1 su bardağı yulaf unu",
+        "2 yumurta (çırpılmış)",
+        "Tuz, karabiber ve dilediğiniz baharatlar",
+        "Servis için yoğurt sos"
+      ],
+      "steps": [
+        "Kabakları dilimleyip ortalarını çıkarın.",
+        "Önce yulaf ununa bulayın; yumurta böylece tamamen yapışıyor.",
+        "Çırpılmış yumurtaya daldırın.",
+        "Tekrar yulaf unu ve baharat karışımına bulayıp fırın tepsisine dizin.",
+        "Önceden ısıtılmış 190°C fırında yaklaşık 20-25 dakika, altın sarısı ve çıtır olana kadar pişirin; yarısında çevirin. Yoğurt sosla servis edin."
+      ],
+      "temp": "190°C",
+      "time": "~20-25 dk",
+      "timer": 20
+    },
+    {
+      "id": "citir-patlican",
+      "title": "Pekmez Soslu Çıtır Patlıcan",
+      "category": "sebze",
+      "image": "assets/recipes/citir-patlican.jpg",
+      "video": "https://www.instagram.com/reel/DcERMp6uvaU/",
+      "gluten": "free",
+      "where": "Ocak",
+      "time": "~30 dk",
+      "intro": "Dışı çıtır, içi yumuşak patlıcan küpleri ve sarımsaklı pekmez sosu.",
+      "badges": [
+        "Vegan"
+      ],
+      "keys": [
+        "patlıcan",
+        "zeytinyağı"
+      ],
+      "ingredients": [
+        "4 patlıcan",
+        "4 yemek kaşığı glutensiz un",
+        "1 yemek kaşığı mısır nişastası",
+        "1 çay kaşığı tuz",
+        "Kızartmak için zeytinyağı",
+        "Sos: 2 yemek kaşığı pekmez, 2 diş ezilmiş sarımsak, bir tutam tuz",
+        "Üzeri için taze soğan"
+      ],
+      "steps": [
+        "Patlıcanları alacalı soyup küp doğrayın, 15 dakika tuzlu suda bekletip iyice kurulayın.",
+        "Un, nişasta ve tuzu karıştırıp patlıcanları bulayın.",
+        "Zeytinyağında kızartın, kâğıt havluya alın.",
+        "Sos malzemelerini karıştırıp patlıcanların üzerine gezdirin.",
+        "Taze soğan serpip servis edin."
+      ],
+      "tip": "Sosu yemeden hemen önce ekleyin, yoksa çıtırlık gider."
+    },
+    {
+      "id": "hardalli-tavuk-sarma",
+      "title": "Hardallı Tavuk Sarma",
+      "category": "sebze",
+      "image": "assets/recipes/hardalli-tavuk-sarma.jpg",
+      "video": "https://www.instagram.com/reel/DdrS3K4oqBw/",
+      "gluten": "contains",
+      "where": "Fırın",
+      "temp": "~200°C",
+      "time": "~30-35 dk",
+      "timer": 30,
+      "intro": "Biber, kuzu kulağı ve kaşar dolu tavuk sarmalar. Üzeri hardal ve soyayla parlıyor.",
+      "badges": [
+        "Ana yemek"
+      ],
+      "keys": [
+        "tavuk",
+        "peynir",
+        "zeytinyağı"
+      ],
+      "ingredients": [
+        "Tavuk göğsü",
+        "Taze kırmızı biber, şerit doğranmış",
+        "Kuzu kulağı",
+        "Kaşar peyniri",
+        "Sos: hardal, zeytinyağı, soya sosu, susam, tuz ve karabiber",
+        "Servis için pirinç pilavı ve dereotu"
+      ],
+      "steps": [
+        "Tavuk göğüslerini ortadan ikiye kesip yağlı kâğıt altında hafifçe döverek inceltin.",
+        "İçine biber, kuzu kulağı ve kaşar koyup sarın, çöp şişle sabitleyin.",
+        "Yağlı kâğıt serili tepsiye dizin.",
+        "Sos malzemelerini karıştırıp sarmalara bolca sürün.",
+        "Yaklaşık 200°C fırında 30-35 dakika, içi tamamen beyazlayana kadar pişirin.",
+        "Pilav ve dereotuyla servis edin."
+      ],
+      "tip": "Klasik soya sosunda buğday var. Glutensiz soya sosu kullanırsanız tarif de glutensiz olur. Derece ve süre yaklaşıktır."
+    },
+    {
+      "id": "pirasali-patates",
+      "title": "Pırasalı Fırın Patates",
+      "category": "sebze",
+      "image": "assets/recipes/pirasali-patates.jpg",
+      "video": "https://www.instagram.com/reel/DeuNm_3yIWt/",
+      "gluten": "free",
+      "where": "Fırın",
+      "temp": "~200°C",
+      "time": "~25 dk",
+      "timer": 25,
+      "intro": "Tabanı ezilmiş patates, üzeri pırasa ve peynir. Tamamı 410 kcal.",
+      "badges": [
+        "410 kcal"
+      ],
+      "keys": [
+        "patates",
+        "pırasa",
         "peynir",
         "domates"
       ],
       "ingredients": [
-        "300-350 g brokoli",
-        "4 yumurta",
-        "100 g peynir (videoda mozzarella ve tulum)",
-        "4-5 çeri domates",
-        "Tuz, karabiber, fesleğen"
+        "3 haşlanmış patates",
+        "1 kâse doğranmış pırasa",
+        "2 yemek kaşığı domates sosu",
+        "50 g yağsız lor veya parmesan (Erzincan tulumu da olur)",
+        "1 çay kaşığı tereyağı",
+        "Karabiber"
       ],
       "steps": [
-        "Brokoliyi kaynar suda 1,5-2 dakika haşlayın, soğuk suya aktarıp kurulayın.",
-        "Pişirme kağıdı serili fırın kabına dizin, yumurtaları kırın; tuz, karabiber ve fesleğen ekleyip karıştırın.",
-        "İkiye bölünmüş çeri domatesleri yerleştirin, peyniri ve isterseniz İtalyan otlarını serpin.",
-        "180°C fırında yaklaşık 20 dakika pişirin."
+        "Yağlı kâğıt serili kelepçeli kalıbın tabanında patatesleri tereyağıyla ezip yayın.",
+        "Domates sosunu sürün.",
+        "Pırasayı dağıtın, karabiber ekleyin, peyniri üzerine rendeleyin.",
+        "Yaklaşık 200°C fırında 25 dakika, üzeri kızarana kadar pişirin."
       ],
-      "tip": "Domates su salacağı için pişme süresi 5-10 dakika uzayabilir."
+      "tip": "Patatesin kenarlarını kalıba doğru biraz yükseltirseniz çıtır bir kabuk oluşur. Derece ve süre yaklaşıktır."
+    },
+    {
+      "id": "girit-kabagi-dolmasi",
+      "title": "Girit Kabağı Dolması",
+      "category": "sebze",
+      "image": "assets/recipes/girit-kabagi-dolmasi.jpg",
+      "video": "https://www.instagram.com/reel/DeZnPG1ysbW/",
+      "gluten": "free",
+      "where": "Fırın",
+      "temp": "190°C",
+      "time": "~45-50 dk",
+      "timer": 45,
+      "intro": "Kendi kapağıyla pişen yuvarlak kabaklar. İçi kuş üzümlü, tarçınlı, kıymalı pilav.",
+      "badges": [
+        "Ana yemek"
+      ],
+      "keys": [
+        "kabak",
+        "soğan",
+        "zeytinyağı"
+      ],
+      "ingredients": [
+        "6 yuvarlak Girit kabağı",
+        "150-200 g kıyma",
+        "1 su bardağı pirinç",
+        "2 kuru soğan",
+        "1/2 su bardağı zeytinyağı",
+        "1 su bardağı ılık su",
+        "1/2 demet dereotu",
+        "2 yemek kaşığı kuş üzümü",
+        "1 tatlı kaşığı kuru nane",
+        "1 tatlı kaşığı sumak",
+        "1 tatlı kaşığı toz şeker",
+        "1 çay kaşığı tarçın",
+        "Tuz ve karabiber"
+      ],
+      "steps": [
+        "Kabakların üstünü kapak gibi kesin, içlerini oyun.",
+        "Soğan ve kıymayı zeytinyağında soteleyin.",
+        "Pirinci, kuş üzümünü, naneyi, tarçını, sumağı, şekeri, tuzu ve karabiberi ekleyin, ılık suyla hafifçe pişirin.",
+        "Ocaktan alıp kıyılmış dereotunu karıştırın.",
+        "Kabakları doldurun, kapaklarını kapatıp borcama dizin.",
+        "Üzerlerine zeytinyağlı ve tuzlu sıcak su gezdirin, folyoyla kapatın.",
+        "190°C fırında kabaklar yumuşayana kadar, yaklaşık 45-50 dakika pişirin."
+      ],
+      "tip": "Kabakları ağzına kadar doldurmayın, pirinç pişerken şişer. Süre yaklaşıktır."
     },
     {
       "id": "pancarli-enginar",
@@ -577,37 +1374,40 @@
       "timer": 35
     },
     {
-      "id": "kabak-halkalari",
-      "title": "Çıtır Kabak Halkaları",
+      "id": "brokoli-graten",
+      "title": "Brokolili Graten",
       "category": "sebze",
-      "image": "assets/recipes/kabak-halkalari.jpg",
-      "video": "https://www.instagram.com/reel/DZ7y-nyOqWz/",
+      "image": "assets/recipes/brokoli-graten.jpg",
+      "video": "https://www.instagram.com/reel/DfCz_z1SnKc/",
       "gluten": "free",
       "where": "Fırın",
-      "intro": "Kabağı sevmeyen bile bu çıtırlığa bayılır.",
+      "temp": "180°C",
+      "time": "20 dk",
+      "timer": 20,
+      "intro": "Brokoli, yumurta ve peynir tek tepside.",
+      "badges": [
+        "Unsuz"
+      ],
       "keys": [
-        "kabak",
-        "yulaf",
+        "brokoli",
         "yumurta",
-        "yoğurt"
+        "peynir",
+        "domates"
       ],
       "ingredients": [
-        "2 orta boy kabak",
-        "Yaklaşık 1 su bardağı yulaf unu",
-        "2 yumurta (çırpılmış)",
-        "Tuz, karabiber ve dilediğiniz baharatlar",
-        "Servis için yoğurt sos"
+        "300-350 g brokoli",
+        "4 yumurta",
+        "100 g peynir (videoda mozzarella ve tulum)",
+        "4-5 çeri domates",
+        "Tuz, karabiber, fesleğen"
       ],
       "steps": [
-        "Kabakları dilimleyip ortalarını çıkarın.",
-        "Önce yulaf ununa bulayın; yumurta böylece tamamen yapışıyor.",
-        "Çırpılmış yumurtaya daldırın.",
-        "Tekrar yulaf unu ve baharat karışımına bulayıp fırın tepsisine dizin.",
-        "Önceden ısıtılmış 190°C fırında yaklaşık 20-25 dakika, altın sarısı ve çıtır olana kadar pişirin; yarısında çevirin. Yoğurt sosla servis edin."
+        "Brokoliyi kaynar suda 1,5-2 dakika haşlayın, soğuk suya aktarıp kurulayın.",
+        "Pişirme kağıdı serili fırın kabına dizin, yumurtaları kırın; tuz, karabiber ve fesleğen ekleyip karıştırın.",
+        "İkiye bölünmüş çeri domatesleri yerleştirin, peyniri ve isterseniz İtalyan otlarını serpin.",
+        "180°C fırında yaklaşık 20 dakika pişirin."
       ],
-      "temp": "190°C",
-      "time": "~20-25 dk",
-      "timer": 20
+      "tip": "Domates su salacağı için pişme süresi 5-10 dakika uzayabilir."
     },
     {
       "id": "sogan-corbasi",

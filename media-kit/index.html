@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=5">
+  <link rel="stylesheet" href="../assets/style.css?v=6">
 </head>
 <body>
   <main class="wrap" id="app">
@@ -18,7 +18,7 @@
     <p class="muted">Yükleniyor…</p>
   </main>
 
-  <script src="../assets/common.js?v=5"></script>
+  <script src="../assets/common.js?v=6"></script>
   <script>
     const MONTHS = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
 
@@ -38,7 +38,9 @@
       const line = points.map((p, i) => `${i ? 'L' : 'M'}${xi(i).toFixed(1)},${y(p.value).toFixed(1)}`).join('');
       const area = `${line}L${xi(points.length - 1)},${H - B}L${xi(0)},${H - B}Z`;
       const ticks = [0, 0.5, 1].map((t) => min + (max - min) * t);
-      const every = points.length > 8 ? 2 : 1;
+      // Label from the newest point backwards and skip any that would touch the previous label.
+      const labelled = new Set();
+      for (let i = points.length - 1, last = Infinity; i >= 0; i--) if (last - xi(i) >= 46) { labelled.add(i); last = xi(i); }
       const few = points.length <= 6;
       const label = (p) => {
         const d = new Date(p.date || `${p.month}-01`);
@@ -51,8 +53,8 @@
           <path class="line" d="${line}"/>
           ${points.map((p, i) => `
             <circle class="dot" cx="${xi(i)}" cy="${y(p.value)}" r="${few ? 4.5 : 3.5}"><title>${label(p)}: ${Site.number(p.value)} takipçi</title></circle>
-            ${few ? `<text class="axis val" x="${xi(i)}" y="${y(p.value) - 10}" text-anchor="middle">${Site.number(p.value)}</text>` : ''}
-            ${i % every === (points.length - 1) % every ? `<text class="axis" x="${xi(i)}" y="${H - 8}" text-anchor="middle">${label(p)}</text>` : ''}`).join('')}
+            ${few && labelled.has(i) ? `<text class="axis val" x="${xi(i)}" y="${y(p.value) - 10}" text-anchor="middle">${Site.number(p.value)}</text>` : ''}
+            ${labelled.has(i) ? `<text class="axis" x="${xi(i)}" y="${H - 8}" text-anchor="middle">${label(p)}</text>` : ''}`).join('')}
         </svg>`;
     }
 
@@ -62,6 +64,16 @@
     // Each stat in its own pastel box.
     const boxGrid = (items, cls = '') => `<div class="box-grid ${cls}">${items.map((m) => `
       <div class="box stat"><span class="v">${Site.esc(m.display ?? Site.format(m.value, m.type))}</span><span class="l">${Site.esc(m.label)}</span></div>`).join('')}</div>`;
+
+    // One total, split into its parts, so the Reels figure never reads as a second, conflicting total.
+    function viewSplit(parts) {
+      const total = parts.reduce((t, p) => t + p.value, 0);
+      return `
+        <div class="split">
+          <p><b>${Site.compact(total)} görüntülenme</b> nereden geldi?</p>
+          <div class="split-bar">${parts.map((p) => `<span style="flex-grow:${p.value}"><b>${Site.compact(p.value)}</b> ${Site.esc(p.label)}</span>`).join('')}</div>
+        </div>`;
+    }
 
     // Age distribution as a donut; gender split sits in the middle.
     const AGE_COLORS = ['var(--butter)', 'var(--sun)', 'var(--berry)', 'var(--lav)', 'var(--sky)', 'var(--leaf)'];
@@ -112,6 +124,7 @@
             <h1>${esc(site.name)}</h1>
             <p class="handle">@${esc(site.handle)} · ${esc(site.subline)}</p>
             <p class="tagline">${esc(site.tagline)}</p>
+            ${site.bio ? `<p class="bio">${esc(site.bio)} <a href="../hakkimda/">Gözde Öztürk kimdir?</a></p>` : ''}
             ${s.growth30 || s.growth90 ? `<span class="pill leaf">📈 ${[s.growth30 && `Son 30 gün +${Site.number(s.growth30)}`, s.growth90 && `Son 90 gün +${Site.number(s.growth90)}`].filter(Boolean).join(' · ')} takipçi</span>` : ''}
           </div>
         </header>
@@ -135,6 +148,7 @@
         <section class="section">
           <h2>Son 90 gün</h2>
           <p class="lead">Instagram istatistikleri${s.period ? ` · ${esc(s.period)}` : ''}</p>
+          ${s.viewSplit?.length ? viewSplit(s.viewSplit) : ''}
           ${boxGrid(s.last90, 'small')}
         </section>` : ''}
 
@@ -162,10 +176,11 @@
         ${s.topReels?.length ? `
         <section class="section">
           <h2>Öne çıkan Reels</h2>
-          <p class="lead">En çok izlenen videolarım. Kapaktaki sayı izlenme.</p>
+          <p class="lead">En çok izlenen videolarım. </p>
           <div class="reel-strip">${s.topReels.map((r) => `
             <a class="reel-tile" href="${esc(r.url)}" target="_blank" rel="noopener">
-              <span class="pic"><img src="../${esc(r.image)}" alt="" loading="lazy"><span class="num">${Site.compact(r.views)}</span></span>
+              <span class="pic"><img src="../${esc(r.image)}" alt="" loading="lazy"></span>
+              <span class="num">${Site.compact(r.views)} izlenme</span>
               <span class="nm">${esc(r.title.split(' · ')[r.title.startsWith("Ankara'nın En İyi") ? 1 : 0])}</span>
               <span class="st">${[[r.comments, 'yorum'], [r.shares, 'paylaşım'], [r.saves, 'kaydetme']].filter(([v]) => v != null).map(([v, l]) => `${Site.compact(v)} ${l}`).join(' · ')}</span>
             </a>`).join('')}
@@ -235,7 +250,8 @@
             <p class="muted" style="margin:0">${x.items.length} video. İzlemek için kapağa dokun.</p>
             <div class="video-grid">${linked.map((i) => `
               <a class="reel-tile" href="${esc(i.url)}" target="_blank" rel="noopener">
-                <span class="pic"><img src="../${esc(i.image)}" alt="" loading="lazy">${i.views ? `<span class="num">${Site.compact(i.views)}</span>` : ''}</span>
+                <span class="pic"><img src="../${esc(i.image)}" alt="" loading="lazy"></span>
+                ${i.views ? `<span class="num">${Site.compact(i.views)} izlenme</span>` : ''}
                 <span class="nm">${esc(i.title)}</span>
               </a>`).join('')}
             </div>

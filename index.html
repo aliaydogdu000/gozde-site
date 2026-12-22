@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=5">
+  <link rel="stylesheet" href="assets/style.css?v=6">
 </head>
 <body>
   <main class="links-wrap">
@@ -27,13 +27,14 @@
       <p class="handle" id="handle">@gozdeoztuuurk</p>
       <p class="tagline" id="tagline"></p>
       <p class="subline" id="subline"></p>
+      <a class="who" href="hakkimda/">Gözde Öztürk kimdir?</a>
       <a class="mail-btn" id="mail" aria-label="E-posta gönder" title="E-posta gönder">💌</a>
     </header>
     <nav class="link-list" id="links" aria-label="Bağlantılar"></nav>
     <footer class="foot">🌻 <span id="year"></span> · <span id="foot-handle"></span></footer>
   </main>
 
-  <script src="assets/common.js?v=5"></script>
+  <script src="assets/common.js?v=6"></script>
   <script>
     (async () => {
       const { icons, esc } = Site;
@@ -72,6 +73,6 @@
       document.getElementById('links').innerHTML = items.map(btn).join('');
     })();
   </script>
-  <script src="assets/molecule.js?v=5"></script>
+  <script src="assets/molecule.js?v=6"></script>
 </body>
 </html>
