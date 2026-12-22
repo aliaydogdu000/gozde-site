@@ -6,16 +6,16 @@
   "headline": [
     {
       "label": "Toplam takipçi",
-      "value": 4247,
+      "value": 4246,
       "type": "number"
+    },
+    {
+      "label": "Toplam görüntülenme · 90 gün",
+      "value": 1116043
     },
     {
       "label": "Toplam Reels izlenme · 90 gün",
       "value": 689877
-    },
-    {
-      "label": "Ortalama izlenme / video",
-      "value": 35279
     },
     {
       "label": "Toplam içerik",
@@ -31,7 +31,7 @@
       "metrics": [
         {
           "label": "Takipçi",
-          "value": 4069,
+          "value": 4068,
           "type": "number"
         },
         {
@@ -142,7 +142,7 @@
     },
     {
       "date": "2026-12-21",
-      "value": 4069
+      "value": 4068
     }
   ],
   "audience": {
