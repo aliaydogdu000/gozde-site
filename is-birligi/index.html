@@ -75,6 +75,7 @@
           <label for="message">Kampanya / ürün hakkında</label>
           <textarea id="message" name="message" required placeholder="Ürün, hedef kitle, beklentiler…"></textarea>
         </div>
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
         <p class="form-note" id="error" role="alert" style="color:var(--berry)" hidden></p>
         <button class="btn block" type="submit">Gönder</button>
         <p class="form-note" id="via"></p>
@@ -92,7 +93,7 @@
       const err = document.getElementById('error');
       // Without a form service the browser opens the visitor's mail app with the message filled in.
       document.getElementById('via').innerHTML = site.formEndpoint
-        ? `Ya da doğrudan yazın: <a href="mailto:${Site.esc(site.email)}">${Site.esc(site.email)}</a>`
+        ? `Bilgileriniz yalnızca size dönüş yapmak için kullanılır, mesaj FormSubmit servisiyle iletilir. Ya da doğrudan yazın: <a href="mailto:${Site.esc(site.email)}">${Site.esc(site.email)}</a>`
         : `Mesajınız e-posta uygulamanızda hazır açılır, oradan göndermeniz gerekir. Doğrudan adres: <a href="mailto:${Site.esc(site.email)}">${Site.esc(site.email)}</a>`;
 
       if (!site.formEndpoint) form.querySelector('button').textContent = 'E-postayı hazırla';
@@ -115,35 +116,43 @@
           Bütçe: fd.get('budget') || '-', 'Yayın tarihi': fd.get('date') || '-', Mesaj: fd.get('message'),
         };
 
-        if (site.formEndpoint) {
-          const btn = form.querySelector('button');
-          btn.disabled = true; btn.textContent = 'Gönderiliyor…';
-          try {
-            const res = await fetch(site.formEndpoint, {
-              method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-              body: JSON.stringify({ ...payload, _replyto: fd.get('email'), _subject: `İş birliği: ${fd.get('brand')}` }),
-            });
-            if (!res.ok) throw new Error();
-          } catch {
-            err.textContent = `Gönderilemedi. Lütfen ${site.email} adresine yazın.`;
-            err.hidden = false; btn.disabled = false; btn.textContent = 'Gönder';
-            return;
-          }
-        } else {
-          // Nothing has been sent yet at this point, so say so and offer a way out when no mail app opens.
-          const body = Object.entries(payload).map(([k, v]) => `${k}: ${v}`).join('\n');
-          const mail = `mailto:${site.email}?subject=${encodeURIComponent(`İş birliği: ${fd.get('brand')}`)}&body=${encodeURIComponent(body)}`;
-          location.href = mail;
+        const body = Object.entries(payload).map(([k, v]) => `${k}: ${v}`).join('\n');
+        const mail = `mailto:${site.email}?subject=${encodeURIComponent(`İş birliği: ${fd.get('brand')}`)}&body=${encodeURIComponent(body)}`;
+        // Nothing has reached the inbox when this shows, so say so and offer a way out.
+        const notSent = (text, linkLabel) => {
           let next = document.getElementById('next');
           if (!next) { next = document.createElement('div'); next.id = 'next'; next.className = 'tip'; next.setAttribute('role', 'status'); form.append(next); }
           next.innerHTML = `
-            <b>Mesajınız henüz gönderilmedi.</b> Açılan e-postada Gönder’e basın. Uygulama açılmadıysa mesajı kopyalayıp <b>${Site.esc(site.email)}</b> adresine yollayın.
-            <div class="next-acts"><button type="button" class="btn dark">Mesajı kopyala</button><a class="btn ghost" href="${Site.esc(mail)}">E-postayı yeniden aç</a></div>`;
+            <b>Mesajınız henüz gönderilmedi.</b> ${text} <b>${Site.esc(site.email)}</b> adresine yollayın.
+            <div class="next-acts"><button type="button" class="btn dark">Mesajı kopyala</button><a class="btn ghost" href="${Site.esc(mail)}">${linkLabel}</a></div>`;
           next.querySelector('button').onclick = async (ev) => {
             try { await navigator.clipboard.writeText(body); ev.target.textContent = 'Kopyalandı'; }
             catch { ev.target.textContent = 'Kopyalanamadı'; }
           };
           next.scrollIntoView({ block: 'center' });
+        };
+
+        if (!site.formEndpoint) {
+          location.href = mail;
+          notSent('Açılan e-postada Gönder’e basın. Uygulama açılmadıysa mesajı kopyalayıp', 'E-postayı yeniden aç');
+          return;
+        }
+
+        const btn = form.querySelector('button[type=submit]');
+        btn.disabled = true; btn.textContent = 'Gönderiliyor…';
+        try {
+          const res = await fetch(site.formEndpoint, {
+            method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            signal: AbortSignal.timeout(20000),
+            body: JSON.stringify({ ...payload, _replyto: fd.get('email'), _subject: `İş birliği: ${fd.get('brand')}`, _template: 'table', _honey: fd.get('_honey') }),
+          });
+          // The service answers 200 with success "false" when it did not deliver, so the status alone is not enough.
+          const reply = await res.json();
+          if (!res.ok || String(reply.success) !== 'true') throw new Error(reply.message || res.status);
+        } catch (e2) {
+          console.warn('Form not delivered:', e2.message);
+          btn.disabled = false; btn.textContent = 'Tekrar dene';
+          notSent('Şu an iletemedik. Tekrar deneyin ya da mesajı kopyalayıp', 'E-postayla gönder');
           return;
         }
 
