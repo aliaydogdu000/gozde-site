@@ -303,25 +303,10 @@ details.group[open] > summary .chev { transform: rotate(180deg); }
 .chip.tt { background: #14101f; color: #fff; }
 .chip.plain { background: var(--surface-2); color: var(--ink); }
 
-/* ---------- Home: molecule + links ---------- */
-.molecule { position: relative; width: 100%; aspect-ratio: 1 / .86; margin: 0 auto 4px; }
-.molecule svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-.molecule line { stroke: var(--ink); stroke-width: 3; stroke-linecap: round; }
-.molecule .avatar { position: absolute; left: 50%; top: 50%; width: 35%; height: auto; aspect-ratio: 1; margin: -17.5% 0 0 -17.5%; padding: 5px; background: var(--ink); }
-.molecule .avatar > * { border: 4px solid #fff; }
-.atom {
-  position: absolute; left: 0; top: 0; display: grid; place-items: center; border-radius: 50%;
-  text-decoration: none; cursor: grab; user-select: none; -webkit-user-select: none; touch-action: pan-y;
-  -webkit-tap-highlight-color: transparent; will-change: transform;
-}
-.atom:active { cursor: grabbing; }
-.atom .in { display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50%; transition: transform .18s ease; }
-.atom:hover .in, .atom:focus-visible .in { transform: scale(1.12); }
-.atom .em { font-size: 1.55em; line-height: 1; }
-.atom .nm { position: absolute; top: calc(100% + 1px); font: 700 12px/1.2 var(--sans); color: var(--ink); white-space: nowrap; background: rgba(255, 255, 255, .85); border-radius: 6px; padding: 0 4px; }
-.mol-hint { text-align: center; font-size: 14px; color: var(--muted); margin: 18px 0 14px; }
-
-.links-wrap { padding-top: 16px; }
+/* ---------- Home ---------- */
+.links-wrap { padding-top: 34px; }
+.profile .avatar { width: 168px; height: 168px; padding: 6px; margin-bottom: 14px; }
+.profile .avatar > * { border-width: 5px; }
 .profile h1 { font-size: 30px; margin-top: 0; }
 .profile .handle { font-size: 16px; font-weight: 700; color: var(--berry-ink); }
 .link-btn {
@@ -424,17 +409,17 @@ dialog.sheet[open] { animation: sheet .22s ease-out; }
 .switch input:checked::after { transform: translateX(19px); }
 .recipes { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 22px 14px; }
 .recipe { display: block; text-decoration: none; min-width: 0; }
-.recipe .pic { position: relative; display: block; aspect-ratio: 1; border-radius: 20px; overflow: hidden; background: var(--surface-2); }
+.recipe .pic { display: block; aspect-ratio: 9 / 16; border-radius: 20px; overflow: hidden; background: var(--surface-2); }
 .recipe img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }
 .recipe:hover img { transform: scale(1.04); }
-.recipe h3 { font-size: 18px; margin: 10px 0 5px; }
+.recipe .marks { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.recipe h3 { font-size: 18px; margin: 7px 0 5px; }
 .recipe .cook { font-size: 15px; color: var(--muted); }
 .recipe .cook b { color: var(--ink); }
 .gf-badge { display: inline-flex; align-items: center; gap: 5px; padding: 4px 11px; border-radius: 999px; font: 700 13.5px/1.35 var(--sans); background: var(--leaf-solid); color: #fff; }
 .gf-badge.contains { background: var(--ink); }
 .gf-badge.flourless { background: var(--butter); color: var(--ink); }
-.recipe .gf-badge { position: absolute; left: 10px; top: 10px; }
-.recipe .hit { position: absolute; right: 10px; bottom: 10px; padding: 3px 10px; border-radius: 999px; background: var(--butter); color: var(--ink); font-weight: 700; font-size: 13px; }
+.recipe .hit { padding: 3px 10px; border-radius: 999px; background: var(--butter); color: var(--ink); font-weight: 700; font-size: 13px; }
 .gf-note { margin-top: 30px; font-size: 14px; color: var(--muted); max-width: 70ch; }
 @media (max-width: 640px) {
   .cats { grid-template-columns: 1fr; gap: 10px; margin-bottom: 22px; }
@@ -443,15 +428,15 @@ dialog.sheet[open] { animation: sheet .22s ease-out; }
   .cat .dish { width: 136px; height: 136px; right: -14px; bottom: -14px; }
   .recipes { grid-template-columns: 1fr 1fr; gap: 20px 12px; }
   .recipe h3 { font-size: 16px; }
-  .recipe .gf-badge { left: 7px; top: 7px; padding: 3px 9px; font-size: 12.5px; }
+  .recipe .gf-badge { padding: 3px 9px; font-size: 12.5px; }
 }
 @media (hover: hover) and (min-width: 641px) { .recipe:hover h3 { text-decoration: underline; text-underline-offset: 3px; } }
 
 .rd { display: grid; grid-template-columns: 300px 1fr; gap: 28px; }
 .rd .side { position: sticky; top: 26px; align-self: start; }
-.rd .side .pic { display: block; position: relative; border-radius: 20px; overflow: hidden; aspect-ratio: 1; background: var(--surface-2); }
+.rd .side .pic { display: block; border-radius: 20px; overflow: hidden; aspect-ratio: 9 / 16; background: var(--surface-2); }
 .rd .side img { width: 100%; height: 100%; object-fit: cover; }
-.rd .side .watch { position: absolute; left: 12px; right: 12px; bottom: 12px; }
+.rd .side .watch { display: flex; margin-top: 12px; }
 .rd h2 { font-size: clamp(27px, 4vw, 36px); margin: 10px 50px 6px 0; }
 .rd .intro { margin: 0 0 14px; font-size: 17px; color: var(--muted); }
 .rd h3 { font-size: 20px; margin: 24px 0 8px; }
@@ -482,10 +467,18 @@ dialog.sheet[open] { animation: sheet .22s ease-out; }
 @media (max-width: 720px) {
   .rd { grid-template-columns: 1fr; gap: 14px; }
   .rd .side { position: static; }
-  .rd .side .pic { aspect-ratio: 5 / 4; }
-  .rd .side img { }
+  .rd .side .pic { width: min(58vw, 230px); margin: 0 auto; }
   .rd h2 { margin-right: 0; }
 }
+/* ---------- TikTok ---------- */
+.tt-head { margin-bottom: 18px; }
+.tt-h { font-size: 20px; margin: 26px 0 10px; }
+/* Tall enough for TikTok's own cookie notice to sit under the videos instead of over them. */
+.tt-box { position: relative; height: 700px; }
+.tt-box p { position: absolute; inset: 60px 0 auto; margin: 0; text-align: center; color: var(--muted); }
+.tt-box iframe { position: relative; display: block; width: 100%; height: 100%; border: 0; }
+.tt-note { margin: 12px 0 0; font-size: 14px; color: var(--muted); text-align: center; }
+
 /* ---------- Views, split by source ---------- */
 .split { margin: 0 0 12px; padding: 16px; border-radius: var(--radius); background: var(--surface-2); }
 .split p { margin: 0 0 10px; }

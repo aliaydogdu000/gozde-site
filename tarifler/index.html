@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=7">
+  <link rel="stylesheet" href="../assets/style.css?v=8">
 </head>
 <body>
   <main class="wrap">
@@ -30,7 +30,7 @@
       <label class="switch"><input type="checkbox" role="switch" id="gf"> Yalnız glutensiz</label>
     </div>
     <div class="recipes" id="list"><p class="empty">Tarifler yükleniyor…</p></div>
-    <p class="gf-note">“Glutensiz” etiketi tarifte kullanılan malzemelere göredir. Çölyak hastasıysan un, yulaf ve kabartma tozu gibi paketli ürünlerin üzerinde de glutensiz ibaresini kontrol et.</p>
+    <p class="gf-note">Tariflerde kullanılan unların hepsi glutensiz. Çölyak hastasıysan yulaf ve kabartma tozu gibi paketli ürünlerin üzerinde de glutensiz ibaresini kontrol et.</p>
   </main>
   <dialog class="sheet" id="sheet" aria-labelledby="r-title"></dialog>
   <div class="timer-bar" id="timer" role="timer" hidden><span class="tn"></span><b></b><button type="button">Durdur</button></div>
@@ -49,12 +49,11 @@
       const cook = (r) => [r.temp && `<b>${esc(r.temp)}</b>`, r.time && `<b>${esc(r.time)}</b>`, !r.time && r.until && esc(r.until.toLocaleLowerCase('tr-TR'))].filter(Boolean).join(' · ');
 
       // ---- Three category tiles ----
-      const FACE = { hamur: 'soganli-pogaca', tatli: 'cikolatali-hurma-tatlisi', sebze: 'brokoli-graten' };
       $('cats').innerHTML = data.categories.map((c) => `
         <button type="button" class="cat ${c.color}" data-cat="${c.id}" aria-pressed="false">
           <span class="t">${esc(c.title)}</span><span>${esc(c.desc)}</span>
           <span class="n">${data.recipes.filter((r) => r.category === c.id).length} tarif</span>
-          <img class="dish" src="../${byId[FACE[c.id]].image}" alt="">
+          <img class="dish" src="../assets/recipes/face-${c.id}.jpg" alt="">
         </button>`).join('');
 
       // ---- Pantry ----
@@ -75,8 +74,8 @@
         $('count').textContent = `${cat ? cat.title : state.keys.size || state.gf ? 'Eşleşen tarifler' : 'Tüm tarifler'} (${shown.length})`;
         $('list').innerHTML = shown.length ? shown.map((r) => `
           <a class="recipe" href="#${r.id}">
-            <span class="pic"><img src="../${esc(r.image)}" alt="" loading="lazy">${badge(r)}
-              ${state.keys.size > 1 ? `<span class="hit">${hits(r).length}/${state.keys.size} malzeme</span>` : ''}</span>
+            <span class="pic"><img src="../${esc(r.image)}" alt="" loading="lazy"></span>
+            <span class="marks">${badge(r)}${state.keys.size > 1 ? `<span class="hit">${hits(r).length}/${state.keys.size} malzeme</span>` : ''}</span>
             <h3>${esc(r.title)}</h3>
             <span class="cook">${esc(r.where)}${cook(r) ? ` · ${cook(r)}` : ''}</span>
           </a>`).join('') : '<p class="empty">Bu seçimle eşleşen tarif yok. Bir malzemeyi kaldırmayı dene.</p>';
@@ -102,8 +101,8 @@
         sheet.innerHTML = `
           <button class="sheet-close" type="button" aria-label="Kapat">✕</button>
           <div class="sheet-pad"><div class="rd">
-            <div class="side"><div class="pic"><img src="../${esc(r.image)}" alt="${esc(r.title)}">
-              <a class="btn watch" href="${esc(r.video)}" target="_blank" rel="noopener">Videoyu izle</a></div></div>
+            <div class="side"><div class="pic"><img src="../${esc(r.image)}" alt="${esc(r.title)}"></div>
+              <a class="btn watch" href="${esc(r.video)}" target="_blank" rel="noopener">Videoyu izle</a></div>
             <div>
               <div class="badges">${badge(r)}${extra.map((b) => `<span class="tag">${esc(b)}</span>`).join('')}</div>
               <h2 id="r-title">${esc(r.title)}</h2>

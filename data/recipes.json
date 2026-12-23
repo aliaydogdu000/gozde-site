@@ -186,7 +186,7 @@
       ],
       "ingredients": [
         "2 su bardağı kırmızı kinoa (geceden ıslatılmış ve süzülmüş)",
-        "5 yemek kaşığı yulaf unu",
+        "5 yemek kaşığı glutensiz yulaf unu",
         "100 g kabak çekirdeği içi (bir kısmı içine, kalanı üzerine)",
         "3 yemek kaşığı zeytinyağı",
         "1/2 su bardağı su",
@@ -493,7 +493,7 @@
       "category": "tatli",
       "image": "assets/recipes/islak-kek.jpg",
       "video": "https://www.instagram.com/reel/DgNe6pVxK8B/",
-      "gluten": "contains",
+      "gluten": "free",
       "where": "Fırın",
       "temp": "170°C",
       "intro": "Ayna gibi parlak sosu, pamuk gibi içiyle klasik.",
@@ -508,7 +508,7 @@
         "1 su bardağı sıvı yağ",
         "1 su bardağı süt",
         "4 yemek kaşığı kakao",
-        "2 su bardağı un",
+        "2 su bardağı glutensiz un",
         "2 paket kabartma tozu",
         "2 paket vanilya",
         "Sos: 1,5 su bardağı süt",
@@ -521,7 +521,7 @@
       "steps": [
         "Yumurta ve şekeri köpük köpük olana kadar iyice çırpın.",
         "Sıvı yağ ve sütü ekleyip karıştırın.",
-        "Un, kakao, kabartma tozu ve vanilyayı eleyerek ekleyin, pürüzsüz bir harç olana kadar çırpın.",
+        "Glutensiz un, kakao, kabartma tozu ve vanilyayı eleyerek ekleyin, pürüzsüz bir harç olana kadar çırpın.",
         "Yağladığınız kalıba döküp önceden ısıtılmış 170°C fırında yaklaşık 30 dakika, kürdan temiz çıkana kadar pişirin.",
         "Sos için tereyağı hariç tüm sos malzemelerini tencerede sürekli karıştırarak kaynatın. Ocaktan almaya yakın tereyağını ekleyip eritin ve ılımaya bırakın.",
         "Kekin ilk sıcağı geçince dilimleyin, sosu her yerine gezdirin, çikolata rendesiyle süsleyin."
@@ -661,7 +661,7 @@
         "4 yumurta",
         "1 su bardağı üzüm pekmezi",
         "1 çay bardağı zeytinyağı",
-        "2,5 su bardağı yulaf unu",
+        "2,5 su bardağı glutensiz yulaf unu",
         "2 havuç, rendelenmiş",
         "1 şeftali, küp doğranmış",
         "1 paket kabartma tozu",
@@ -845,7 +845,7 @@
       "category": "tatli",
       "image": "assets/recipes/tavada-muzlu-kek.jpg",
       "video": "https://www.instagram.com/reel/DZsX3YcIMUx/",
-      "gluten": "contains",
+      "gluten": "free",
       "where": "Ocak",
       "time": "~20-25 dk",
       "timer": 20,
@@ -865,14 +865,14 @@
         "2 yemek kaşığı çikolata ya da kakaolu fındık kreması",
         "1 çay bardağı sıvı yağ",
         "1 paket quark veya süzme yoğurt (ya da 1 su bardağı süt)",
-        "Yaklaşık 1,5 su bardağı un",
+        "Yaklaşık 1,5 su bardağı glutensiz un",
         "2 yemek kaşığı kakao",
         "İsteğe göre vanilya ve kabartma tozu",
         "Üzeri için kahve ve beyaz çikolata pulları"
       ],
       "steps": [
         "Muzları ezin, yumurta, fındık kreması, yağ ve yoğurdu ekleyip karıştırın.",
-        "Un ve kakaoyu ekleyip akışkan bir hamur elde edin.",
+        "Glutensiz un ve kakaoyu ekleyip akışkan bir hamur elde edin.",
         "Hafifçe yağlanmış tavaya dökün, kapağını kapatıp en kısık ateşte yaklaşık 20-25 dakika pişirin.",
         "Üzerini biraz suyla açılmış kahveyle ıslatın, beyaz çikolata pullarıyla süsleyin."
       ],
@@ -1166,7 +1166,7 @@
       ],
       "ingredients": [
         "2 orta boy kabak",
-        "Yaklaşık 1 su bardağı yulaf unu",
+        "Yaklaşık 1 su bardağı glutensiz yulaf unu",
         "2 yumurta (çırpılmış)",
         "Tuz, karabiber ve dilediğiniz baharatlar",
         "Servis için yoğurt sos"

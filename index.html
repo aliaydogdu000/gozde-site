@@ -13,16 +13,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=7">
+  <link rel="stylesheet" href="assets/style.css?v=8">
 </head>
 <body>
   <main class="links-wrap">
-    <div class="molecule" id="molecule">
-      <svg id="bonds" aria-hidden="true"></svg>
-      <div class="avatar" id="avatar"><span></span></div>
-    </div>
-    <p class="mol-hint">Bir malzemeye dokun, tarifi gelsin.</p>
     <header class="profile">
+      <div class="avatar" id="avatar"><span></span></div>
       <h1 id="name">Gözde ÖZTÜRK AYDOĞDU</h1>
       <p class="handle" id="handle">@gozdeoztuuurk</p>
       <p class="tagline" id="tagline"></p>
@@ -60,12 +56,13 @@
       const items = [
         {
           href: 'tarifler/', cls: 'c-recipes', title: 'Tarifler', sub: 'Hamur işleri, tatlılar, sebzeliler',
-          dishes: ['soganli-pogaca', 'cikolatali-hurma-tatlisi', 'brokoli-graten'],
+          dishes: ['face-hamur', 'face-tatli', 'face-sebze'],
         },
         { href: 'media-kit/', cls: 'c-lav', icon: icons.chart, title: 'Media Kit · İstatistikler' },
         { href: 'harita/', cls: 'c-leaf', icon: icons.pin, title: 'Mekan Haritası · Yerel Rehber Önerilerim' },
         ...site.socials.map((s) => ({
-          href: s.url, external: true, cls: `c-${Site.platformChip[s.type] || 'plain'}`,
+          // TikTok goes through our own page: inside Instagram's browser its site hides the profile behind pop-ups.
+          href: s.type === 'tiktok' ? 'tiktok/' : s.url, external: s.type !== 'tiktok', cls: `c-${Site.platformChip[s.type] || 'plain'}`,
           icon: icons[s.type] || icons.link, title: s.label,
         })),
         { href: 'is-birligi/', cls: 'c-collab', icon: icons.spark, title: 'İş birliği için yaz' },
@@ -73,6 +70,5 @@
       document.getElementById('links').innerHTML = items.map(btn).join('');
     })();
   </script>
-  <script src="assets/molecule.js?v=6"></script>
 </body>
 </html>

@@ -51,7 +51,7 @@
       "id": "tiktok",
       "name": "TikTok",
       "handle": "@Gozde.Cooks",
-      "url": "https://www.tiktok.com/@gozde.cooks",
+      "url": "../tiktok/",
       "metrics": [
         {
           "label": "Takipçi",

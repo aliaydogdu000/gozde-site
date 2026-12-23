@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr" data-base="..">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TikTok · @gozde.cooks</title>
+  <meta name="description" content="Gözde Öztürk Aydoğdu’nun TikTok profili ve son videoları: @gozde.cooks">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌻</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css?v=8">
+</head>
+<body>
+  <main class="links-wrap">
+    <a class="back" href="../" id="back">Ana sayfa</a>
+    <header class="profile tt-head">
+      <div class="avatar"><img src="../assets/avatar.jpg" alt="Gözde Öztürk Aydoğdu"></div>
+      <h1>TikTok</h1>
+      <p class="handle">@gozde.cooks</p>
+    </header>
+    <a class="btn dark block" id="open" href="https://www.tiktok.com/@gozde.cooks" target="_blank" rel="noopener">TikTok’ta aç ve takip et</a>
+    <p class="tt-note">Açılmazsa TikTok’ta <b>gozde.cooks</b> diye ara.</p>
+    <h2 class="tt-h">Son videolar</h2>
+    <div class="tt-box">
+      <p>Videolar TikTok’tan yükleniyor…</p>
+      <iframe src="https://www.tiktok.com/embed/@gozde.cooks?lang=tr-TR" title="gozde.cooks TikTok profili ve son videoları" allow="fullscreen" allowtransparency="true"></iframe>
+    </div>
+  </main>
+  <script src="../assets/common.js?v=6"></script>
+  <script>
+    (() => {
+      document.getElementById('back').innerHTML = `${Site.icons.back} Ana sayfa`;
+      const open = document.getElementById('open');
+      const web = open.href;
+      const ua = navigator.userAgent;
+      // Instagram, Facebook and similar in-app browsers do not hand tiktok.com links to the TikTok app, so ask for it by name.
+      if (/Android/i.test(ua)) {
+        open.removeAttribute('target');
+        open.href = `intent://www.tiktok.com/@gozde.cooks#Intent;scheme=https;package=com.zhiliaoapp.musically;S.browser_fallback_url=${encodeURIComponent(web)};end`;
+      } else if (/iPhone|iPad|iPod/i.test(ua) && /Instagram|FBAN|FBAV/i.test(ua)) {
+        open.removeAttribute('target');
+        open.addEventListener('click', (e) => {
+          e.preventDefault();
+          location.href = 'snssdk1233://user/profile/7452348854148645896';
+          setTimeout(() => { if (!document.hidden) location.href = web; }, 2500); // app not installed
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
