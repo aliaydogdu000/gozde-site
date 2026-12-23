@@ -1223,7 +1223,7 @@
       "category": "sebze",
       "image": "assets/recipes/hardalli-tavuk-sarma.jpg",
       "video": "https://www.instagram.com/reel/DdrS3K4oqBw/",
-      "gluten": "contains",
+      "gluten": "free",
       "where": "Fırın",
       "temp": "~200°C",
       "time": "~30-35 dk",
@@ -1242,7 +1242,7 @@
         "Taze kırmızı biber, şerit doğranmış",
         "Kuzu kulağı",
         "Kaşar peyniri",
-        "Sos: hardal, zeytinyağı, soya sosu, susam, tuz ve karabiber",
+        "Sos: hardal, zeytinyağı, glutensiz soya sosu, susam, tuz ve karabiber",
         "Servis için pirinç pilavı ve dereotu"
       ],
       "steps": [
@@ -1253,7 +1253,7 @@
         "Yaklaşık 200°C fırında 30-35 dakika, içi tamamen beyazlayana kadar pişirin.",
         "Pilav ve dereotuyla servis edin."
       ],
-      "tip": "Klasik soya sosunda buğday var. Glutensiz soya sosu kullanırsanız tarif de glutensiz olur. Derece ve süre yaklaşıktır."
+      "tip": "Klasik soya sosunda buğday var, etiketinde glutensiz yazanı seçin. Derece ve süre yaklaşıktır."
     },
     {
       "id": "pirasali-patates",
